@@ -1,0 +1,6 @@
+{
+  "name": "KineticFit Energy Dashboard",
+  "description": "Real-time kinetic energy harvesting telemetry, floor map, environmental impact analytics, and facility management dashboard for human-powered fitness studios.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

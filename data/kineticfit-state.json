@@ -1,0 +1,5230 @@
+{
+  "adminCredentialHash": null,
+  "settings": {
+    "facilityName": "KineticFit Flagship Studio",
+    "tariffRate": 0.18,
+    "currency": "USD",
+    "emissionFactorKgPerKwh": 0.82,
+    "offlineThresholdHours": 24,
+    "alertEmail": "facilities@kineticfit.studio",
+    "gridMode": "auto",
+    "batterySocPct": 68.4,
+    "batteryCapacityKwh": 80
+  },
+  "machines": [
+    {
+      "id": "tm-01",
+      "name": "Strider Pro TM-01",
+      "type": "treadmill",
+      "floorZone": "cardio",
+      "ratedMaxWatts": 380,
+      "installationDate": "2025-03-14",
+      "lastMaintenance": "2026-10-18",
+      "nextMaintenance": "2027-01-18",
+      "isActive": true,
+      "status": "active",
+      "mqttTopic": "gym/floor1/treadmill/001",
+      "calibrationFactor": 1,
+      "coords": {
+        "x": 140,
+        "y": 120
+      },
+      "currentUser": "Ananya Sharma",
+      "watts": 242.2,
+      "voltage": 48.86,
+      "current": 4.96,
+      "frequency": 50,
+      "powerFactor": 0.97,
+      "efficiencyPct": 93.1,
+      "sessionDurationSec": 2080,
+      "sessionWh": 108.58,
+      "history10s": [
+        276.3,
+        277,
+        274.8,
+        270.1,
+        263.8,
+        257,
+        250.7,
+        245.9,
+        243,
+        242.2
+      ],
+      "historicalSessions": [
+        {
+          "id": "ec99c613-0078-4562-bf86-a9a81a3fcddb",
+          "startedAt": "2026-11-30T06:15:00Z",
+          "durationSec": 2140,
+          "totalWh": 106,
+          "avgWatts": 178,
+          "peakWatts": 263,
+          "efficiencyPct": 92.4,
+          "memberLabel": "Ananya S."
+        },
+        {
+          "id": "05572a9b-f17b-4fc2-aa78-31fa5c7a060c",
+          "startedAt": "2026-11-29T18:10:00Z",
+          "durationSec": 2700,
+          "totalWh": 125,
+          "avgWatts": 167,
+          "peakWatts": 246,
+          "efficiencyPct": 91.8,
+          "memberLabel": "Rohan M."
+        },
+        {
+          "id": "51c70808-a7aa-4c47-8d4f-c834c0d7a6fd",
+          "startedAt": "2026-11-28T07:45:00Z",
+          "durationSec": 1850,
+          "totalWh": 96,
+          "avgWatts": 187,
+          "peakWatts": 271,
+          "efficiencyPct": 93.1,
+          "memberLabel": "Maya K."
+        },
+        {
+          "id": "711ac5c1-4219-4515-ad46-a692f2dd2df5",
+          "startedAt": "2026-11-27T17:30:00Z",
+          "durationSec": 2400,
+          "totalWh": 106,
+          "avgWatts": 158,
+          "peakWatts": 233,
+          "efficiencyPct": 90.6,
+          "memberLabel": "Elena R."
+        }
+      ],
+      "tips": [
+        {
+          "id": "tip-1",
+          "author": "Ananya Sharma",
+          "text": "Maintaining a 4% incline at 9.5 km/h keeps output steady above 180W.",
+          "createdAt": "2026-11-24T09:15:00Z"
+        }
+      ]
+    },
+    {
+      "id": "tm-02",
+      "name": "Strider Pro TM-02",
+      "type": "treadmill",
+      "floorZone": "cardio",
+      "ratedMaxWatts": 380,
+      "installationDate": "2025-03-14",
+      "lastMaintenance": "2026-10-18",
+      "nextMaintenance": "2027-01-18",
+      "isActive": true,
+      "status": "active",
+      "mqttTopic": "gym/floor1/treadmill/002",
+      "calibrationFactor": 1,
+      "coords": {
+        "x": 250,
+        "y": 120
+      },
+      "currentUser": "Vikram Nair",
+      "watts": 76.2,
+      "voltage": 47.72,
+      "current": 1.6,
+      "frequency": 50,
+      "powerFactor": 0.94,
+      "efficiencyPct": 89.9,
+      "sessionDurationSec": 1640,
+      "sessionWh": 56.23,
+      "history10s": [
+        94.9,
+        87.3,
+        80.2,
+        74.5,
+        70.8,
+        69.4,
+        70,
+        71.9,
+        74.3,
+        76.2
+      ],
+      "historicalSessions": [
+        {
+          "id": "ee088a83-21e0-4520-9a77-950ad35aa2d2",
+          "startedAt": "2026-11-30T06:15:00Z",
+          "durationSec": 2140,
+          "totalWh": 86,
+          "avgWatts": 145,
+          "peakWatts": 215,
+          "efficiencyPct": 92.4,
+          "memberLabel": "Vikram N."
+        },
+        {
+          "id": "3844516b-aaf5-445c-95b3-85039cc5e67a",
+          "startedAt": "2026-11-29T18:10:00Z",
+          "durationSec": 2700,
+          "totalWh": 102,
+          "avgWatts": 136,
+          "peakWatts": 200,
+          "efficiencyPct": 91.8,
+          "memberLabel": "Rohan M."
+        },
+        {
+          "id": "0dc00a8d-adc4-41cb-9d03-bdcb2848429f",
+          "startedAt": "2026-11-28T07:45:00Z",
+          "durationSec": 1850,
+          "totalWh": 78,
+          "avgWatts": 152,
+          "peakWatts": 220,
+          "efficiencyPct": 93.1,
+          "memberLabel": "Maya K."
+        },
+        {
+          "id": "808d4eab-5aec-47ea-8a92-87d697992567",
+          "startedAt": "2026-11-27T17:30:00Z",
+          "durationSec": 2400,
+          "totalWh": 86,
+          "avgWatts": 129,
+          "peakWatts": 190,
+          "efficiencyPct": 90.6,
+          "memberLabel": "Elena R."
+        }
+      ],
+      "tips": []
+    },
+    {
+      "id": "tm-03",
+      "name": "Strider Pro TM-03",
+      "type": "treadmill",
+      "floorZone": "cardio",
+      "ratedMaxWatts": 380,
+      "installationDate": "2025-04-02",
+      "lastMaintenance": "2026-11-02",
+      "nextMaintenance": "2027-02-02",
+      "isActive": true,
+      "status": "idle",
+      "mqttTopic": "gym/floor1/treadmill/003",
+      "calibrationFactor": 1,
+      "coords": {
+        "x": 360,
+        "y": 120
+      },
+      "currentUser": null,
+      "watts": 12,
+      "voltage": 48,
+      "current": 0.25,
+      "frequency": 50,
+      "powerFactor": 0.91,
+      "efficiencyPct": 88.2,
+      "sessionDurationSec": 0,
+      "sessionWh": 0,
+      "history10s": [
+        8.1,
+        8,
+        8.2,
+        8.7,
+        9.4,
+        10.2,
+        11,
+        11.6,
+        11.9,
+        12
+      ],
+      "historicalSessions": [
+        {
+          "id": "c004018b-b5e3-4583-b519-8010a91fdd08",
+          "startedAt": "2026-11-30T06:15:00Z",
+          "durationSec": 2140,
+          "totalWh": 90,
+          "avgWatts": 152,
+          "peakWatts": 225,
+          "efficiencyPct": 92.4,
+          "memberLabel": "Priya T."
+        },
+        {
+          "id": "362d272e-fd66-4320-bf4a-4f6e5073699b",
+          "startedAt": "2026-11-29T18:10:00Z",
+          "durationSec": 2700,
+          "totalWh": 107,
+          "avgWatts": 143,
+          "peakWatts": 210,
+          "efficiencyPct": 91.8,
+          "memberLabel": "Rohan M."
+        },
+        {
+          "id": "9135c108-6e2d-491c-966f-b3259ffafbaa",
+          "startedAt": "2026-11-28T07:45:00Z",
+          "durationSec": 1850,
+          "totalWh": 82,
+          "avgWatts": 160,
+          "peakWatts": 231,
+          "efficiencyPct": 93.1,
+          "memberLabel": "Maya K."
+        },
+        {
+          "id": "910535d0-7ec4-4227-b984-0e0946e827af",
+          "startedAt": "2026-11-27T17:30:00Z",
+          "durationSec": 2400,
+          "totalWh": 90,
+          "avgWatts": 135,
+          "peakWatts": 199,
+          "efficiencyPct": 90.6,
+          "memberLabel": "Elena R."
+        }
+      ],
+      "tips": []
+    },
+    {
+      "id": "tm-04",
+      "name": "Strider Pro TM-04",
+      "type": "treadmill",
+      "floorZone": "cardio",
+      "ratedMaxWatts": 380,
+      "installationDate": "2025-04-02",
+      "lastMaintenance": "2026-09-12",
+      "nextMaintenance": "2026-12-12",
+      "isActive": false,
+      "status": "maintenance",
+      "mqttTopic": "gym/floor1/treadmill/004",
+      "calibrationFactor": 0.98,
+      "coords": {
+        "x": 470,
+        "y": 120
+      },
+      "currentUser": null,
+      "watts": 0,
+      "voltage": 0,
+      "current": 0,
+      "frequency": 0,
+      "powerFactor": 0,
+      "efficiencyPct": 0,
+      "sessionDurationSec": 0,
+      "sessionWh": 0,
+      "history10s": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "historicalSessions": [
+        {
+          "id": "8871f455-acd9-4fa4-966b-5ae669bc570e",
+          "startedAt": "2026-11-30T06:15:00Z",
+          "durationSec": 2140,
+          "totalWh": 97,
+          "avgWatts": 164,
+          "peakWatts": 243,
+          "efficiencyPct": 92.4,
+          "memberLabel": "Kabir D."
+        },
+        {
+          "id": "f3e9adfe-9bce-403f-a9f9-863961ecaba4",
+          "startedAt": "2026-11-29T18:10:00Z",
+          "durationSec": 2700,
+          "totalWh": 116,
+          "avgWatts": 154,
+          "peakWatts": 226,
+          "efficiencyPct": 91.8,
+          "memberLabel": "Rohan M."
+        },
+        {
+          "id": "c59a1a1e-59e8-4109-902e-460a96765dbd",
+          "startedAt": "2026-11-28T07:45:00Z",
+          "durationSec": 1850,
+          "totalWh": 88,
+          "avgWatts": 172,
+          "peakWatts": 249,
+          "efficiencyPct": 93.1,
+          "memberLabel": "Maya K."
+        },
+        {
+          "id": "a8309d62-a8aa-402d-b7cf-fe2c35a84cc5",
+          "startedAt": "2026-11-27T17:30:00Z",
+          "durationSec": 2400,
+          "totalWh": 97,
+          "avgWatts": 146,
+          "peakWatts": 215,
+          "efficiencyPct": 90.6,
+          "memberLabel": "Elena R."
+        }
+      ],
+      "tips": []
+    },
+    {
+      "id": "bk-01",
+      "name": "VoltCycle Spin BK-01",
+      "type": "bike",
+      "floorZone": "cardio",
+      "ratedMaxWatts": 550,
+      "installationDate": "2025-01-20",
+      "lastMaintenance": "2026-11-10",
+      "nextMaintenance": "2027-02-10",
+      "isActive": true,
+      "status": "active",
+      "mqttTopic": "gym/floor1/bike/001",
+      "calibrationFactor": 1,
+      "coords": {
+        "x": 140,
+        "y": 270
+      },
+      "currentUser": "Elena Rostova",
+      "watts": 495.5,
+      "voltage": 49.54,
+      "current": 10,
+      "frequency": 50,
+      "powerFactor": 0.98,
+      "efficiencyPct": 95,
+      "sessionDurationSec": 2600,
+      "sessionWh": 213.36,
+      "history10s": [
+        480.5,
+        479.4,
+        476.5,
+        472.9,
+        470,
+        469.1,
+        471.2,
+        476.6,
+        485,
+        495.5
+      ],
+      "historicalSessions": [
+        {
+          "id": "7d9c3d86-9cb1-4b58-a991-176a3f9e2653",
+          "startedAt": "2026-11-30T06:15:00Z",
+          "durationSec": 2140,
+          "totalWh": 152,
+          "avgWatts": 255,
+          "peakWatts": 377,
+          "efficiencyPct": 92.4,
+          "memberLabel": "Elena R."
+        },
+        {
+          "id": "0c0d76d5-2c76-48f9-91ea-31275d3f617f",
+          "startedAt": "2026-11-29T18:10:00Z",
+          "durationSec": 2700,
+          "totalWh": 180,
+          "avgWatts": 240,
+          "peakWatts": 352,
+          "efficiencyPct": 91.8,
+          "memberLabel": "Rohan M."
+        },
+        {
+          "id": "aa2cb59b-d981-4e3e-add5-841e4a69e4d6",
+          "startedAt": "2026-11-28T07:45:00Z",
+          "durationSec": 1850,
+          "totalWh": 138,
+          "avgWatts": 268,
+          "peakWatts": 388,
+          "efficiencyPct": 93.1,
+          "memberLabel": "Maya K."
+        },
+        {
+          "id": "f2b2a437-e53a-41af-b52e-c9a4f1b52ea5",
+          "startedAt": "2026-11-27T17:30:00Z",
+          "durationSec": 2400,
+          "totalWh": 151,
+          "avgWatts": 227,
+          "peakWatts": 334,
+          "efficiencyPct": 90.6,
+          "memberLabel": "Elena R."
+        }
+      ],
+      "tips": [
+        {
+          "id": "tip-2",
+          "author": "Elena Rostova",
+          "text": "90 RPM at resistance level 14 gives the cleanest torque curve without knee fatigue.",
+          "createdAt": "2026-11-28T17:40:00Z"
+        }
+      ]
+    },
+    {
+      "id": "bk-02",
+      "name": "VoltCycle Spin BK-02",
+      "type": "bike",
+      "floorZone": "cardio",
+      "ratedMaxWatts": 550,
+      "installationDate": "2025-01-20",
+      "lastMaintenance": "2026-11-10",
+      "nextMaintenance": "2027-02-10",
+      "isActive": true,
+      "status": "active",
+      "mqttTopic": "gym/floor1/bike/002",
+      "calibrationFactor": 1,
+      "coords": {
+        "x": 250,
+        "y": 270
+      },
+      "currentUser": "Arjun Patel",
+      "watts": 366.7,
+      "voltage": 48.93,
+      "current": 7.49,
+      "frequency": 50,
+      "powerFactor": 0.97,
+      "efficiencyPct": 93.3,
+      "sessionDurationSec": 1845,
+      "sessionWh": 122.63,
+      "history10s": [
+        316.2,
+        314.9,
+        316.1,
+        320.4,
+        327.6,
+        336.9,
+        347,
+        356.3,
+        363.3,
+        366.7
+      ],
+      "historicalSessions": [
+        {
+          "id": "7de299bc-6da9-41af-b7e3-d66872f82a3d",
+          "startedAt": "2026-11-30T06:15:00Z",
+          "durationSec": 2140,
+          "totalWh": 130,
+          "avgWatts": 218,
+          "peakWatts": 323,
+          "efficiencyPct": 92.4,
+          "memberLabel": "Arjun P."
+        },
+        {
+          "id": "aded5f9b-7985-4fdb-b364-1aba8b04f614",
+          "startedAt": "2026-11-29T18:10:00Z",
+          "durationSec": 2700,
+          "totalWh": 154,
+          "avgWatts": 205,
+          "peakWatts": 301,
+          "efficiencyPct": 91.8,
+          "memberLabel": "Rohan M."
+        },
+        {
+          "id": "266b2158-154f-4462-b830-d446c1bbc273",
+          "startedAt": "2026-11-28T07:45:00Z",
+          "durationSec": 1850,
+          "totalWh": 118,
+          "avgWatts": 229,
+          "peakWatts": 331,
+          "efficiencyPct": 93.1,
+          "memberLabel": "Maya K."
+        },
+        {
+          "id": "aadf6801-4b73-4221-841b-e3d499185947",
+          "startedAt": "2026-11-27T17:30:00Z",
+          "durationSec": 2400,
+          "totalWh": 129,
+          "avgWatts": 194,
+          "peakWatts": 286,
+          "efficiencyPct": 90.6,
+          "memberLabel": "Elena R."
+        }
+      ],
+      "tips": []
+    },
+    {
+      "id": "bk-03",
+      "name": "VoltCycle Spin BK-03",
+      "type": "bike",
+      "floorZone": "cardio",
+      "ratedMaxWatts": 550,
+      "installationDate": "2025-02-11",
+      "lastMaintenance": "2026-10-29",
+      "nextMaintenance": "2027-01-29",
+      "isActive": true,
+      "status": "active",
+      "mqttTopic": "gym/floor1/bike/003",
+      "calibrationFactor": 1,
+      "coords": {
+        "x": 360,
+        "y": 270
+      },
+      "currentUser": "Maya Kapoor",
+      "watts": 125.1,
+      "voltage": 47.79,
+      "current": 2.62,
+      "frequency": 50,
+      "powerFactor": 0.94,
+      "efficiencyPct": 90.1,
+      "sessionDurationSec": 1300,
+      "sessionWh": 34.08,
+      "history10s": [
+        117.8,
+        125.6,
+        134.4,
+        142.7,
+        149,
+        152,
+        150.8,
+        145.4,
+        136.4,
+        125.1
+      ],
+      "historicalSessions": [
+        {
+          "id": "9a653a8e-c50c-4c17-bb21-bc4cba919d39",
+          "startedAt": "2026-11-30T06:15:00Z",
+          "durationSec": 2140,
+          "totalWh": 104,
+          "avgWatts": 175,
+          "peakWatts": 259,
+          "efficiencyPct": 92.4,
+          "memberLabel": "Maya K."
+        },
+        {
+          "id": "0e8714ad-2d39-4d2a-9649-689d0c477ea3",
+          "startedAt": "2026-11-29T18:10:00Z",
+          "durationSec": 2700,
+          "totalWh": 123,
+          "avgWatts": 165,
+          "peakWatts": 241,
+          "efficiencyPct": 91.8,
+          "memberLabel": "Rohan M."
+        },
+        {
+          "id": "f350250c-e363-46ac-bb1f-e1b4890af133",
+          "startedAt": "2026-11-28T07:45:00Z",
+          "durationSec": 1850,
+          "totalWh": 94,
+          "avgWatts": 184,
+          "peakWatts": 266,
+          "efficiencyPct": 93.1,
+          "memberLabel": "Maya K."
+        },
+        {
+          "id": "edbfb2da-8aab-4186-91c7-a9471355abc6",
+          "startedAt": "2026-11-27T17:30:00Z",
+          "durationSec": 2400,
+          "totalWh": 104,
+          "avgWatts": 156,
+          "peakWatts": 229,
+          "efficiencyPct": 90.6,
+          "memberLabel": "Elena R."
+        }
+      ],
+      "tips": []
+    },
+    {
+      "id": "el-01",
+      "name": "ArcMotion Elliptical EL-01",
+      "type": "elliptical",
+      "floorZone": "cardio",
+      "ratedMaxWatts": 340,
+      "installationDate": "2025-05-09",
+      "lastMaintenance": "2026-11-05",
+      "nextMaintenance": "2027-02-05",
+      "isActive": true,
+      "status": "active",
+      "mqttTopic": "gym/floor1/elliptical/001",
+      "calibrationFactor": 1,
+      "coords": {
+        "x": 470,
+        "y": 270
+      },
+      "currentUser": "Siddharth Rao",
+      "watts": 103.8,
+      "voltage": 47.99,
+      "current": 2.16,
+      "frequency": 50,
+      "powerFactor": 0.95,
+      "efficiencyPct": 90.7,
+      "sessionDurationSec": 2220,
+      "sessionWh": 89.76,
+      "history10s": [
+        143.7,
+        145.2,
+        144.3,
+        140.9,
+        135.3,
+        128.2,
+        120.5,
+        113.3,
+        107.5,
+        103.8
+      ],
+      "historicalSessions": [
+        {
+          "id": "ef36f148-169d-41c8-885f-650e7920d480",
+          "startedAt": "2026-11-30T06:15:00Z",
+          "durationSec": 2140,
+          "totalWh": 89,
+          "avgWatts": 150,
+          "peakWatts": 222,
+          "efficiencyPct": 92.4,
+          "memberLabel": "Siddharth R."
+        },
+        {
+          "id": "196eed8c-f3af-4c69-a7c9-298d3d909068",
+          "startedAt": "2026-11-29T18:10:00Z",
+          "durationSec": 2700,
+          "totalWh": 106,
+          "avgWatts": 141,
+          "peakWatts": 207,
+          "efficiencyPct": 91.8,
+          "memberLabel": "Rohan M."
+        },
+        {
+          "id": "4b00d29d-e394-424f-8d0a-3eaa7a04bb5d",
+          "startedAt": "2026-11-28T07:45:00Z",
+          "durationSec": 1850,
+          "totalWh": 81,
+          "avgWatts": 158,
+          "peakWatts": 228,
+          "efficiencyPct": 93.1,
+          "memberLabel": "Maya K."
+        },
+        {
+          "id": "31671ae1-ef3e-4697-86f4-8d32862db5b2",
+          "startedAt": "2026-11-27T17:30:00Z",
+          "durationSec": 2400,
+          "totalWh": 89,
+          "avgWatts": 134,
+          "peakWatts": 197,
+          "efficiencyPct": 90.6,
+          "memberLabel": "Elena R."
+        }
+      ],
+      "tips": []
+    },
+    {
+      "id": "el-02",
+      "name": "ArcMotion Elliptical EL-02",
+      "type": "elliptical",
+      "floorZone": "cardio",
+      "ratedMaxWatts": 340,
+      "installationDate": "2025-05-09",
+      "lastMaintenance": "2026-11-05",
+      "nextMaintenance": "2027-02-05",
+      "isActive": true,
+      "status": "active",
+      "mqttTopic": "gym/floor1/elliptical/002",
+      "calibrationFactor": 1,
+      "coords": {
+        "x": 140,
+        "y": 420
+      },
+      "currentUser": "Neha Verma",
+      "watts": 70.7,
+      "voltage": 47.74,
+      "current": 1.48,
+      "frequency": 50,
+      "powerFactor": 0.94,
+      "efficiencyPct": 90,
+      "sessionDurationSec": 1550,
+      "sessionWh": 34.94,
+      "history10s": [
+        92.2,
+        85.1,
+        77.4,
+        70.1,
+        64.2,
+        62,
+        62,
+        63.2,
+        66.4,
+        70.7
+      ],
+      "historicalSessions": [
+        {
+          "id": "ddf9f311-16ed-4e88-9c90-804976bfc85b",
+          "startedAt": "2026-11-30T06:15:00Z",
+          "durationSec": 2140,
+          "totalWh": 78,
+          "avgWatts": 132,
+          "peakWatts": 195,
+          "efficiencyPct": 92.4,
+          "memberLabel": "Neha V."
+        },
+        {
+          "id": "eecf45fc-8619-431a-9d82-7882763a5bf4",
+          "startedAt": "2026-11-29T18:10:00Z",
+          "durationSec": 2700,
+          "totalWh": 93,
+          "avgWatts": 124,
+          "peakWatts": 182,
+          "efficiencyPct": 91.8,
+          "memberLabel": "Rohan M."
+        },
+        {
+          "id": "557f2832-8b9e-4365-a705-70d87bdb640e",
+          "startedAt": "2026-11-28T07:45:00Z",
+          "durationSec": 1850,
+          "totalWh": 71,
+          "avgWatts": 139,
+          "peakWatts": 201,
+          "efficiencyPct": 93.1,
+          "memberLabel": "Maya K."
+        },
+        {
+          "id": "d0ff50da-79ec-4567-8b21-110ac530f851",
+          "startedAt": "2026-11-27T17:30:00Z",
+          "durationSec": 2400,
+          "totalWh": 78,
+          "avgWatts": 117,
+          "peakWatts": 173,
+          "efficiencyPct": 90.6,
+          "memberLabel": "Elena R."
+        }
+      ],
+      "tips": []
+    },
+    {
+      "id": "rw-01",
+      "name": "HydroPull Rower RW-01",
+      "type": "rower",
+      "floorZone": "endurance",
+      "ratedMaxWatts": 460,
+      "installationDate": "2025-02-18",
+      "lastMaintenance": "2026-10-25",
+      "nextMaintenance": "2027-01-25",
+      "isActive": true,
+      "status": "active",
+      "mqttTopic": "gym/floor1/rower/001",
+      "calibrationFactor": 1,
+      "coords": {
+        "x": 650,
+        "y": 130
+      },
+      "currentUser": "Devika Menon",
+      "watts": 97.1,
+      "voltage": 47.75,
+      "current": 2.03,
+      "frequency": 50,
+      "powerFactor": 0.94,
+      "efficiencyPct": 90,
+      "sessionDurationSec": 1890,
+      "sessionWh": 110.71,
+      "history10s": [
+        64.4,
+        62,
+        62,
+        64,
+        68.9,
+        75.6,
+        82.9,
+        89.5,
+        94.4,
+        97.1
+      ],
+      "historicalSessions": [
+        {
+          "id": "ee27b0ef-01eb-4c39-95d2-398339991e34",
+          "startedAt": "2026-11-30T06:15:00Z",
+          "durationSec": 2140,
+          "totalWh": 131,
+          "avgWatts": 220,
+          "peakWatts": 326,
+          "efficiencyPct": 92.4,
+          "memberLabel": "Devika M."
+        },
+        {
+          "id": "d5079087-2ef5-41e1-b335-1e1cf0dd7f7b",
+          "startedAt": "2026-11-29T18:10:00Z",
+          "durationSec": 2700,
+          "totalWh": 155,
+          "avgWatts": 207,
+          "peakWatts": 304,
+          "efficiencyPct": 91.8,
+          "memberLabel": "Rohan M."
+        },
+        {
+          "id": "dffc2cc7-5518-42ef-ba4e-ee2d265e305d",
+          "startedAt": "2026-11-28T07:45:00Z",
+          "durationSec": 1850,
+          "totalWh": 119,
+          "avgWatts": 231,
+          "peakWatts": 334,
+          "efficiencyPct": 93.1,
+          "memberLabel": "Maya K."
+        },
+        {
+          "id": "ab6d1042-1966-4904-a41a-708ef7012884",
+          "startedAt": "2026-11-27T17:30:00Z",
+          "durationSec": 2400,
+          "totalWh": 131,
+          "avgWatts": 196,
+          "peakWatts": 288,
+          "efficiencyPct": 90.6,
+          "memberLabel": "Elena R."
+        }
+      ],
+      "tips": [
+        {
+          "id": "tip-3",
+          "author": "Devika Menon",
+          "text": "Damper at 6 with steady 26 strokes/min harvests more consistent Wh than erratic sprints.",
+          "createdAt": "2026-11-26T18:20:00Z"
+        }
+      ]
+    },
+    {
+      "id": "rw-02",
+      "name": "HydroPull Rower RW-02",
+      "type": "rower",
+      "floorZone": "endurance",
+      "ratedMaxWatts": 460,
+      "installationDate": "2025-02-18",
+      "lastMaintenance": "2026-10-25",
+      "nextMaintenance": "2027-01-25",
+      "isActive": true,
+      "status": "active",
+      "mqttTopic": "gym/floor1/rower/002",
+      "calibrationFactor": 1,
+      "coords": {
+        "x": 820,
+        "y": 130
+      },
+      "currentUser": "Liam OConnor",
+      "watts": 276.6,
+      "voltage": 48.76,
+      "current": 5.67,
+      "frequency": 50,
+      "powerFactor": 0.97,
+      "efficiencyPct": 92.8,
+      "sessionDurationSec": 1710,
+      "sessionWh": 101.25,
+      "history10s": [
+        247.2,
+        254.7,
+        263.1,
+        270.9,
+        277.1,
+        280.9,
+        282.2,
+        281.3,
+        279.1,
+        276.6
+      ],
+      "historicalSessions": [
+        {
+          "id": "43c26df5-f6fe-48ca-81a6-08769006f8f0",
+          "startedAt": "2026-11-30T06:15:00Z",
+          "durationSec": 2140,
+          "totalWh": 116,
+          "avgWatts": 195,
+          "peakWatts": 289,
+          "efficiencyPct": 92.4,
+          "memberLabel": "Liam O."
+        },
+        {
+          "id": "76063322-140a-435a-b459-7813ae50f576",
+          "startedAt": "2026-11-29T18:10:00Z",
+          "durationSec": 2700,
+          "totalWh": 137,
+          "avgWatts": 183,
+          "peakWatts": 269,
+          "efficiencyPct": 91.8,
+          "memberLabel": "Rohan M."
+        },
+        {
+          "id": "0bb2f8e7-1f88-4352-a40c-ba2f968663d1",
+          "startedAt": "2026-11-28T07:45:00Z",
+          "durationSec": 1850,
+          "totalWh": 105,
+          "avgWatts": 205,
+          "peakWatts": 296,
+          "efficiencyPct": 93.1,
+          "memberLabel": "Maya K."
+        },
+        {
+          "id": "35a9ca59-12e8-4fa1-aace-b469bc561ef9",
+          "startedAt": "2026-11-27T17:30:00Z",
+          "durationSec": 2400,
+          "totalWh": 116,
+          "avgWatts": 174,
+          "peakWatts": 255,
+          "efficiencyPct": 90.6,
+          "memberLabel": "Elena R."
+        }
+      ],
+      "tips": []
+    },
+    {
+      "id": "sc-01",
+      "name": "ApexClimb Stair SC-01",
+      "type": "stair_climber",
+      "floorZone": "endurance",
+      "ratedMaxWatts": 420,
+      "installationDate": "2025-06-01",
+      "lastMaintenance": "2026-11-12",
+      "nextMaintenance": "2027-02-12",
+      "isActive": true,
+      "status": "active",
+      "mqttTopic": "gym/floor1/stair/001",
+      "calibrationFactor": 1,
+      "coords": {
+        "x": 735,
+        "y": 265
+      },
+      "currentUser": "Zoya Khan",
+      "watts": 381.8,
+      "voltage": 49.56,
+      "current": 7.7,
+      "frequency": 50,
+      "powerFactor": 0.98,
+      "efficiencyPct": 95,
+      "sessionDurationSec": 1470,
+      "sessionWh": 89.06,
+      "history10s": [
+        386.4,
+        386.4,
+        386.4,
+        386,
+        384,
+        381.3,
+        379,
+        378,
+        378.9,
+        381.8
+      ],
+      "historicalSessions": [
+        {
+          "id": "ad4e6c13-2892-44a1-bcca-e4b4dab7d864",
+          "startedAt": "2026-11-30T06:15:00Z",
+          "durationSec": 2140,
+          "totalWh": 99,
+          "avgWatts": 166,
+          "peakWatts": 246,
+          "efficiencyPct": 92.4,
+          "memberLabel": "Zoya K."
+        },
+        {
+          "id": "c1508a88-a122-49f6-8589-0235312f3ae4",
+          "startedAt": "2026-11-29T18:10:00Z",
+          "durationSec": 2700,
+          "totalWh": 117,
+          "avgWatts": 156,
+          "peakWatts": 229,
+          "efficiencyPct": 91.8,
+          "memberLabel": "Rohan M."
+        },
+        {
+          "id": "a4e07c27-8979-4c23-844c-2d05d858e864",
+          "startedAt": "2026-11-28T07:45:00Z",
+          "durationSec": 1850,
+          "totalWh": 90,
+          "avgWatts": 174,
+          "peakWatts": 252,
+          "efficiencyPct": 93.1,
+          "memberLabel": "Maya K."
+        },
+        {
+          "id": "56bea602-3599-47a1-a2b3-636a64b9defd",
+          "startedAt": "2026-11-27T17:30:00Z",
+          "durationSec": 2400,
+          "totalWh": 98,
+          "avgWatts": 148,
+          "peakWatts": 217,
+          "efficiencyPct": 90.6,
+          "memberLabel": "Elena R."
+        }
+      ],
+      "tips": []
+    },
+    {
+      "id": "cp-01",
+      "name": "DynamoRack Cable CP-01",
+      "type": "cable",
+      "floorZone": "strength",
+      "ratedMaxWatts": 320,
+      "installationDate": "2025-07-15",
+      "lastMaintenance": "2026-11-01",
+      "nextMaintenance": "2027-02-01",
+      "isActive": true,
+      "status": "active",
+      "mqttTopic": "gym/floor1/cable/001",
+      "calibrationFactor": 1,
+      "coords": {
+        "x": 660,
+        "y": 420
+      },
+      "currentUser": "Marcus Vance",
+      "watts": 128.6,
+      "voltage": 48.24,
+      "current": 2.67,
+      "frequency": 50,
+      "powerFactor": 0.95,
+      "efficiencyPct": 91.4,
+      "sessionDurationSec": 1380,
+      "sessionWh": 28.97,
+      "history10s": [
+        123.7,
+        121.2,
+        118.8,
+        117.1,
+        116.7,
+        117.8,
+        120.2,
+        123.3,
+        126.4,
+        128.6
+      ],
+      "historicalSessions": [
+        {
+          "id": "2f0585b8-fb84-4218-a860-7729ff9528c6",
+          "startedAt": "2026-11-30T06:15:00Z",
+          "durationSec": 2140,
+          "totalWh": 50,
+          "avgWatts": 84,
+          "peakWatts": 124,
+          "efficiencyPct": 92.4,
+          "memberLabel": "Marcus V."
+        },
+        {
+          "id": "f3d3cd72-a1e1-4fdd-9b00-3f4933e80893",
+          "startedAt": "2026-11-29T18:10:00Z",
+          "durationSec": 2700,
+          "totalWh": 59,
+          "avgWatts": 79,
+          "peakWatts": 116,
+          "efficiencyPct": 91.8,
+          "memberLabel": "Rohan M."
+        },
+        {
+          "id": "dbe7437f-2bd2-4173-b9c5-8689159447a1",
+          "startedAt": "2026-11-28T07:45:00Z",
+          "durationSec": 1850,
+          "totalWh": 45,
+          "avgWatts": 88,
+          "peakWatts": 128,
+          "efficiencyPct": 93.1,
+          "memberLabel": "Maya K."
+        },
+        {
+          "id": "0aee5eef-5cc2-40f4-827b-df4e127fb3c8",
+          "startedAt": "2026-11-27T17:30:00Z",
+          "durationSec": 2400,
+          "totalWh": 50,
+          "avgWatts": 75,
+          "peakWatts": 110,
+          "efficiencyPct": 90.6,
+          "memberLabel": "Elena R."
+        }
+      ],
+      "tips": []
+    },
+    {
+      "id": "ae-01",
+      "name": "TorqueArm Ergo AE-01",
+      "type": "arm_ergometer",
+      "floorZone": "strength",
+      "ratedMaxWatts": 260,
+      "installationDate": "2025-07-15",
+      "lastMaintenance": "2026-11-01",
+      "nextMaintenance": "2027-02-01",
+      "isActive": true,
+      "status": "active",
+      "mqttTopic": "gym/floor1/ergo/001",
+      "calibrationFactor": 1,
+      "coords": {
+        "x": 830,
+        "y": 420
+      },
+      "currentUser": "Tara Iyer",
+      "watts": 41.2,
+      "voltage": 47.61,
+      "current": 0.87,
+      "frequency": 50,
+      "powerFactor": 0.94,
+      "efficiencyPct": 89.6,
+      "sessionDurationSec": 1155,
+      "sessionWh": 13.26,
+      "history10s": [
+        42.1,
+        42.1,
+        43.2,
+        45.1,
+        47.1,
+        48.7,
+        49.2,
+        48.1,
+        45.4,
+        41.2
+      ],
+      "historicalSessions": [
+        {
+          "id": "006e8d7a-dc86-4bbb-b89f-ee48e56fd3a8",
+          "startedAt": "2026-11-30T06:15:00Z",
+          "durationSec": 2140,
+          "totalWh": 40,
+          "avgWatts": 68,
+          "peakWatts": 101,
+          "efficiencyPct": 92.4,
+          "memberLabel": "Tara I."
+        },
+        {
+          "id": "b9c656a3-25ba-4fc5-b5a5-2053811b4fb2",
+          "startedAt": "2026-11-29T18:10:00Z",
+          "durationSec": 2700,
+          "totalWh": 48,
+          "avgWatts": 64,
+          "peakWatts": 94,
+          "efficiencyPct": 91.8,
+          "memberLabel": "Rohan M."
+        },
+        {
+          "id": "12aef629-b08b-4045-9963-5f54d2ba8baf",
+          "startedAt": "2026-11-28T07:45:00Z",
+          "durationSec": 1850,
+          "totalWh": 37,
+          "avgWatts": 71,
+          "peakWatts": 103,
+          "efficiencyPct": 93.1,
+          "memberLabel": "Maya K."
+        },
+        {
+          "id": "b75903e3-a667-4a53-9466-7ccaa75e2869",
+          "startedAt": "2026-11-27T17:30:00Z",
+          "durationSec": 2400,
+          "totalWh": 40,
+          "avgWatts": 61,
+          "peakWatts": 89,
+          "efficiencyPct": 90.6,
+          "memberLabel": "Elena R."
+        }
+      ],
+      "tips": []
+    }
+  ],
+  "issues": [
+    {
+      "id": "iss-1",
+      "machineId": "tm-04",
+      "machineName": "Strider Pro TM-04",
+      "severity": "critical",
+      "description": "Belt tension encoder showing intermittent optical slip above 10 km/h; locked for scheduled bearing alignment.",
+      "reportedBy": "Facility Engineering",
+      "status": "open",
+      "createdAt": "2026-11-29T14:20:00Z"
+    },
+    {
+      "id": "iss-2",
+      "machineId": "cp-01",
+      "machineName": "DynamoRack Cable CP-01",
+      "severity": "low",
+      "description": "Pulley return spring slightly noisy on eccentric phase; lubrication scheduled.",
+      "reportedBy": "Marcus Vance",
+      "status": "open",
+      "createdAt": "2026-11-30T07:05:00Z"
+    }
+  ],
+  "leaderboard": [
+    {
+      "id": "mem-1",
+      "name": "Elena Rostova",
+      "role": "trainer",
+      "avatarUrl": "/src/assets/images/avatar_athlete_1_1796057516974.jpg",
+      "dailyKwh": 0.84,
+      "weeklyKwh": 5.92,
+      "monthlyKwh": 23.4,
+      "allTimeKwh": 186.4,
+      "avgWatts": 248,
+      "sessionsCompleted": 89,
+      "streakDays": 14,
+      "personalBestWatts": 562,
+      "badges": [
+        "power_user",
+        "high_voltage",
+        "on_fire",
+        "eco_warrior",
+        "iron_generator"
+      ]
+    },
+    {
+      "id": "mem-2",
+      "name": "Arjun Patel",
+      "role": "member",
+      "avatarUrl": "/src/assets/images/avatar_athlete_2_1796057517454.jpg",
+      "dailyKwh": 0.72,
+      "weeklyKwh": 5.14,
+      "monthlyKwh": 20.1,
+      "allTimeKwh": 142.8,
+      "avgWatts": 224,
+      "sessionsCompleted": 74,
+      "streakDays": 11,
+      "personalBestWatts": 534,
+      "badges": [
+        "power_user",
+        "high_voltage",
+        "on_fire",
+        "eco_warrior",
+        "iron_generator"
+      ]
+    },
+    {
+      "id": "mem-3",
+      "name": "Ananya Sharma",
+      "role": "trainer",
+      "avatarUrl": "/src/assets/images/avatar_athlete_3_1796057517690.jpg",
+      "dailyKwh": 0.65,
+      "weeklyKwh": 4.48,
+      "monthlyKwh": 18.7,
+      "allTimeKwh": 128.5,
+      "avgWatts": 198,
+      "sessionsCompleted": 63,
+      "streakDays": 9,
+      "personalBestWatts": 486,
+      "badges": [
+        "power_user",
+        "on_fire",
+        "eco_warrior",
+        "iron_generator"
+      ]
+    },
+    {
+      "id": "mem-4",
+      "name": "Devika Menon",
+      "role": "member",
+      "dailyKwh": 0.59,
+      "weeklyKwh": 4.12,
+      "monthlyKwh": 16.9,
+      "allTimeKwh": 112,
+      "avgWatts": 215,
+      "sessionsCompleted": 55,
+      "streakDays": 8,
+      "personalBestWatts": 518,
+      "badges": [
+        "power_user",
+        "high_voltage",
+        "on_fire",
+        "eco_warrior",
+        "iron_generator"
+      ]
+    },
+    {
+      "id": "mem-5",
+      "name": "Vikram Nair",
+      "role": "member",
+      "dailyKwh": 0.52,
+      "weeklyKwh": 3.74,
+      "monthlyKwh": 14.8,
+      "allTimeKwh": 94.2,
+      "avgWatts": 182,
+      "sessionsCompleted": 51,
+      "streakDays": 7,
+      "personalBestWatts": 445,
+      "badges": [
+        "on_fire",
+        "eco_warrior",
+        "iron_generator"
+      ]
+    },
+    {
+      "id": "mem-6",
+      "name": "Liam OConnor",
+      "role": "member",
+      "dailyKwh": 0.48,
+      "weeklyKwh": 3.35,
+      "monthlyKwh": 13.4,
+      "allTimeKwh": 82.7,
+      "avgWatts": 194,
+      "sessionsCompleted": 42,
+      "streakDays": 5,
+      "personalBestWatts": 508,
+      "badges": [
+        "high_voltage",
+        "eco_warrior"
+      ]
+    },
+    {
+      "id": "mem-7",
+      "name": "Siddharth Rao",
+      "role": "member",
+      "dailyKwh": 0.43,
+      "weeklyKwh": 2.98,
+      "monthlyKwh": 11.9,
+      "allTimeKwh": 74.1,
+      "avgWatts": 164,
+      "sessionsCompleted": 39,
+      "streakDays": 6,
+      "personalBestWatts": 390,
+      "badges": [
+        "eco_warrior"
+      ]
+    },
+    {
+      "id": "mem-8",
+      "name": "Zoya Khan",
+      "role": "member",
+      "dailyKwh": 0.39,
+      "weeklyKwh": 2.64,
+      "monthlyKwh": 10.6,
+      "allTimeKwh": 68.3,
+      "avgWatts": 171,
+      "sessionsCompleted": 36,
+      "streakDays": 4,
+      "personalBestWatts": 412,
+      "badges": [
+        "eco_warrior"
+      ]
+    },
+    {
+      "id": "mem-9",
+      "name": "Maya Kapoor",
+      "role": "member",
+      "dailyKwh": 0.31,
+      "weeklyKwh": 2.18,
+      "monthlyKwh": 9.2,
+      "allTimeKwh": 54.6,
+      "avgWatts": 146,
+      "sessionsCompleted": 31,
+      "streakDays": 7,
+      "personalBestWatts": 368,
+      "badges": [
+        "on_fire",
+        "eco_warrior"
+      ]
+    },
+    {
+      "id": "mem-10",
+      "name": "Marcus Vance",
+      "role": "staff",
+      "dailyKwh": 0.27,
+      "weeklyKwh": 1.95,
+      "monthlyKwh": 8.1,
+      "allTimeKwh": 47.2,
+      "avgWatts": 138,
+      "sessionsCompleted": 27,
+      "streakDays": 3,
+      "personalBestWatts": 344,
+      "badges": [
+        "eco_warrior"
+      ]
+    },
+    {
+      "id": "mem-11",
+      "name": "Neha Verma",
+      "role": "member",
+      "dailyKwh": 0.22,
+      "weeklyKwh": 1.62,
+      "monthlyKwh": 6.9,
+      "allTimeKwh": 38.4,
+      "avgWatts": 126,
+      "sessionsCompleted": 21,
+      "streakDays": 2,
+      "personalBestWatts": 295,
+      "badges": []
+    },
+    {
+      "id": "mem-12",
+      "name": "Tara Iyer",
+      "role": "member",
+      "dailyKwh": 0.19,
+      "weeklyKwh": 1.41,
+      "monthlyKwh": 5.8,
+      "allTimeKwh": 29.5,
+      "avgWatts": 112,
+      "sessionsCompleted": 18,
+      "streakDays": 4,
+      "personalBestWatts": 274,
+      "badges": []
+    }
+  ],
+  "facilityUsers": [
+    {
+      "id": "mem-1",
+      "name": "Elena Rostova",
+      "email": "elena.rostova@kineticfit.studio",
+      "role": "trainer",
+      "status": "active",
+      "joinedDate": "2025-01-15",
+      "totalKwh": 186.4
+    },
+    {
+      "id": "mem-2",
+      "name": "Arjun Patel",
+      "email": "arjun.patel@kineticfit.studio",
+      "role": "member",
+      "status": "active",
+      "joinedDate": "2025-02-15",
+      "totalKwh": 142.8
+    },
+    {
+      "id": "mem-3",
+      "name": "Ananya Sharma",
+      "email": "ananya.sharma@kineticfit.studio",
+      "role": "trainer",
+      "status": "active",
+      "joinedDate": "2025-03-15",
+      "totalKwh": 128.5
+    },
+    {
+      "id": "mem-4",
+      "name": "Devika Menon",
+      "email": "devika.menon@kineticfit.studio",
+      "role": "member",
+      "status": "active",
+      "joinedDate": "2025-04-15",
+      "totalKwh": 112
+    },
+    {
+      "id": "mem-5",
+      "name": "Vikram Nair",
+      "email": "vikram.nair@kineticfit.studio",
+      "role": "member",
+      "status": "active",
+      "joinedDate": "2025-05-15",
+      "totalKwh": 94.2
+    },
+    {
+      "id": "mem-6",
+      "name": "Liam OConnor",
+      "email": "liam.oconnor@kineticfit.studio",
+      "role": "member",
+      "status": "active",
+      "joinedDate": "2025-06-15",
+      "totalKwh": 82.7
+    },
+    {
+      "id": "mem-7",
+      "name": "Siddharth Rao",
+      "email": "siddharth.rao@kineticfit.studio",
+      "role": "member",
+      "status": "active",
+      "joinedDate": "2025-07-15",
+      "totalKwh": 74.1
+    },
+    {
+      "id": "mem-8",
+      "name": "Zoya Khan",
+      "email": "zoya.khan@kineticfit.studio",
+      "role": "member",
+      "status": "active",
+      "joinedDate": "2025-08-15",
+      "totalKwh": 68.3
+    },
+    {
+      "id": "mem-9",
+      "name": "Maya Kapoor",
+      "email": "maya.kapoor@kineticfit.studio",
+      "role": "member",
+      "status": "active",
+      "joinedDate": "2025-01-15",
+      "totalKwh": 54.6
+    },
+    {
+      "id": "mem-10",
+      "name": "Marcus Vance",
+      "email": "marcus.vance@kineticfit.studio",
+      "role": "staff",
+      "status": "active",
+      "joinedDate": "2025-02-15",
+      "totalKwh": 47.2
+    },
+    {
+      "id": "mem-11",
+      "name": "Neha Verma",
+      "email": "neha.verma@kineticfit.studio",
+      "role": "member",
+      "status": "active",
+      "joinedDate": "2025-03-15",
+      "totalKwh": 38.4
+    },
+    {
+      "id": "mem-12",
+      "name": "Tara Iyer",
+      "email": "tara.iyer@kineticfit.studio",
+      "role": "member",
+      "status": "active",
+      "joinedDate": "2025-04-15",
+      "totalKwh": 29.5
+    }
+  ],
+  "dailyImpact": [
+    {
+      "date": "2025-12-01",
+      "totalKwh": 58.78,
+      "co2OffsetKg": 48.2,
+      "treesEquivalent": 2.3,
+      "costSaved": 10.58,
+      "peakKw": 3.16,
+      "peakTime": "18:44"
+    },
+    {
+      "date": "2025-12-02",
+      "totalKwh": 59.55,
+      "co2OffsetKg": 48.83,
+      "treesEquivalent": 2.3,
+      "costSaved": 10.72,
+      "peakKw": 3.02,
+      "peakTime": "17:33"
+    },
+    {
+      "date": "2025-12-03",
+      "totalKwh": 59.87,
+      "co2OffsetKg": 49.09,
+      "treesEquivalent": 2.3,
+      "costSaved": 10.78,
+      "peakKw": 2.88,
+      "peakTime": "19:22"
+    },
+    {
+      "date": "2025-12-04",
+      "totalKwh": 59.75,
+      "co2OffsetKg": 48.99,
+      "treesEquivalent": 2.3,
+      "costSaved": 10.75,
+      "peakKw": 2.74,
+      "peakTime": "18:11"
+    },
+    {
+      "date": "2025-12-05",
+      "totalKwh": 59.18,
+      "co2OffsetKg": 48.53,
+      "treesEquivalent": 2.3,
+      "costSaved": 10.65,
+      "peakKw": 2.6,
+      "peakTime": "17:00"
+    },
+    {
+      "date": "2025-12-06",
+      "totalKwh": 68.69,
+      "co2OffsetKg": 56.33,
+      "treesEquivalent": 2.7,
+      "costSaved": 12.36,
+      "peakKw": 4.02,
+      "peakTime": "19:49"
+    },
+    {
+      "date": "2025-12-07",
+      "totalKwh": 67.12,
+      "co2OffsetKg": 55.04,
+      "treesEquivalent": 2.6,
+      "costSaved": 12.08,
+      "peakKw": 3.88,
+      "peakTime": "18:38"
+    },
+    {
+      "date": "2025-12-08",
+      "totalKwh": 55.26,
+      "co2OffsetKg": 45.31,
+      "treesEquivalent": 2.2,
+      "costSaved": 9.95,
+      "peakKw": 3.44,
+      "peakTime": "17:27"
+    },
+    {
+      "date": "2025-12-09",
+      "totalKwh": 53.44,
+      "co2OffsetKg": 43.82,
+      "treesEquivalent": 2.1,
+      "costSaved": 9.62,
+      "peakKw": 3.3,
+      "peakTime": "19:16"
+    },
+    {
+      "date": "2025-12-10",
+      "totalKwh": 51.51,
+      "co2OffsetKg": 42.24,
+      "treesEquivalent": 2,
+      "costSaved": 9.27,
+      "peakKw": 3.16,
+      "peakTime": "18:05"
+    },
+    {
+      "date": "2025-12-11",
+      "totalKwh": 49.56,
+      "co2OffsetKg": 40.64,
+      "treesEquivalent": 1.9,
+      "costSaved": 8.92,
+      "peakKw": 3.02,
+      "peakTime": "17:54"
+    },
+    {
+      "date": "2025-12-12",
+      "totalKwh": 47.7,
+      "co2OffsetKg": 39.11,
+      "treesEquivalent": 1.9,
+      "costSaved": 8.59,
+      "peakKw": 2.88,
+      "peakTime": "19:43"
+    },
+    {
+      "date": "2025-12-13",
+      "totalKwh": 54.28,
+      "co2OffsetKg": 44.51,
+      "treesEquivalent": 2.1,
+      "costSaved": 9.77,
+      "peakKw": 3.04,
+      "peakTime": "18:32"
+    },
+    {
+      "date": "2025-12-14",
+      "totalKwh": 52.58,
+      "co2OffsetKg": 43.12,
+      "treesEquivalent": 2.1,
+      "costSaved": 9.46,
+      "peakKw": 2.9,
+      "peakTime": "17:21"
+    },
+    {
+      "date": "2025-12-15",
+      "totalKwh": 43.44,
+      "co2OffsetKg": 35.62,
+      "treesEquivalent": 1.7,
+      "costSaved": 7.82,
+      "peakKw": 3.72,
+      "peakTime": "19:10"
+    },
+    {
+      "date": "2025-12-16",
+      "totalKwh": 42.68,
+      "co2OffsetKg": 35,
+      "treesEquivalent": 1.7,
+      "costSaved": 7.68,
+      "peakKw": 3.58,
+      "peakTime": "18:59"
+    },
+    {
+      "date": "2025-12-17",
+      "totalKwh": 42.32,
+      "co2OffsetKg": 34.7,
+      "treesEquivalent": 1.7,
+      "costSaved": 7.62,
+      "peakKw": 3.44,
+      "peakTime": "17:48"
+    },
+    {
+      "date": "2025-12-18",
+      "totalKwh": 42.35,
+      "co2OffsetKg": 34.73,
+      "treesEquivalent": 1.7,
+      "costSaved": 7.62,
+      "peakKw": 3.3,
+      "peakTime": "19:37"
+    },
+    {
+      "date": "2025-12-19",
+      "totalKwh": 42.77,
+      "co2OffsetKg": 35.07,
+      "treesEquivalent": 1.7,
+      "costSaved": 7.7,
+      "peakKw": 3.16,
+      "peakTime": "18:26"
+    },
+    {
+      "date": "2025-12-20",
+      "totalKwh": 51.37,
+      "co2OffsetKg": 42.12,
+      "treesEquivalent": 2,
+      "costSaved": 9.25,
+      "peakKw": 3.32,
+      "peakTime": "17:15"
+    },
+    {
+      "date": "2025-12-21",
+      "totalKwh": 52.61,
+      "co2OffsetKg": 43.14,
+      "treesEquivalent": 2.1,
+      "costSaved": 9.47,
+      "peakKw": 3.18,
+      "peakTime": "19:04"
+    },
+    {
+      "date": "2025-12-22",
+      "totalKwh": 45.85,
+      "co2OffsetKg": 37.6,
+      "treesEquivalent": 1.8,
+      "costSaved": 8.25,
+      "peakKw": 2.74,
+      "peakTime": "18:53"
+    },
+    {
+      "date": "2025-12-23",
+      "totalKwh": 47.26,
+      "co2OffsetKg": 38.75,
+      "treesEquivalent": 1.8,
+      "costSaved": 8.51,
+      "peakKw": 2.6,
+      "peakTime": "17:42"
+    },
+    {
+      "date": "2025-12-24",
+      "totalKwh": 48.7,
+      "co2OffsetKg": 39.93,
+      "treesEquivalent": 1.9,
+      "costSaved": 8.77,
+      "peakKw": 3.72,
+      "peakTime": "19:31"
+    },
+    {
+      "date": "2025-12-25",
+      "totalKwh": 50.08,
+      "co2OffsetKg": 41.07,
+      "treesEquivalent": 2,
+      "costSaved": 9.01,
+      "peakKw": 3.58,
+      "peakTime": "18:20"
+    },
+    {
+      "date": "2025-12-26",
+      "totalKwh": 51.32,
+      "co2OffsetKg": 42.08,
+      "treesEquivalent": 2,
+      "costSaved": 9.24,
+      "peakKw": 3.44,
+      "peakTime": "17:09"
+    },
+    {
+      "date": "2025-12-27",
+      "totalKwh": 61.74,
+      "co2OffsetKg": 50.63,
+      "treesEquivalent": 2.4,
+      "costSaved": 11.11,
+      "peakKw": 3.6,
+      "peakTime": "19:58"
+    },
+    {
+      "date": "2025-12-28",
+      "totalKwh": 62.57,
+      "co2OffsetKg": 51.31,
+      "treesEquivalent": 2.4,
+      "costSaved": 11.26,
+      "peakKw": 3.46,
+      "peakTime": "18:47"
+    },
+    {
+      "date": "2025-12-29",
+      "totalKwh": 53.36,
+      "co2OffsetKg": 43.76,
+      "treesEquivalent": 2.1,
+      "costSaved": 9.6,
+      "peakKw": 3.02,
+      "peakTime": "17:36"
+    },
+    {
+      "date": "2025-12-30",
+      "totalKwh": 53.3,
+      "co2OffsetKg": 43.71,
+      "treesEquivalent": 2.1,
+      "costSaved": 9.59,
+      "peakKw": 2.88,
+      "peakTime": "19:25"
+    },
+    {
+      "date": "2025-12-31",
+      "totalKwh": 52.83,
+      "co2OffsetKg": 43.32,
+      "treesEquivalent": 2.1,
+      "costSaved": 9.51,
+      "peakKw": 2.74,
+      "peakTime": "18:14"
+    },
+    {
+      "date": "2026-01-01",
+      "totalKwh": 51.94,
+      "co2OffsetKg": 42.59,
+      "treesEquivalent": 2,
+      "costSaved": 9.35,
+      "peakKw": 2.6,
+      "peakTime": "17:03"
+    },
+    {
+      "date": "2026-01-02",
+      "totalKwh": 50.66,
+      "co2OffsetKg": 41.54,
+      "treesEquivalent": 2,
+      "costSaved": 9.12,
+      "peakKw": 3.72,
+      "peakTime": "19:52"
+    },
+    {
+      "date": "2026-01-03",
+      "totalKwh": 57.88,
+      "co2OffsetKg": 47.46,
+      "treesEquivalent": 2.3,
+      "costSaved": 10.42,
+      "peakKw": 3.88,
+      "peakTime": "18:41"
+    },
+    {
+      "date": "2026-01-04",
+      "totalKwh": 55.67,
+      "co2OffsetKg": 45.65,
+      "treesEquivalent": 2.2,
+      "costSaved": 10.02,
+      "peakKw": 3.74,
+      "peakTime": "17:30"
+    },
+    {
+      "date": "2026-01-05",
+      "totalKwh": 45.1,
+      "co2OffsetKg": 36.98,
+      "treesEquivalent": 1.8,
+      "costSaved": 8.12,
+      "peakKw": 3.3,
+      "peakTime": "19:19"
+    },
+    {
+      "date": "2026-01-06",
+      "totalKwh": 42.94,
+      "co2OffsetKg": 35.21,
+      "treesEquivalent": 1.7,
+      "costSaved": 7.73,
+      "peakKw": 3.16,
+      "peakTime": "18:08"
+    },
+    {
+      "date": "2026-01-07",
+      "totalKwh": 40.77,
+      "co2OffsetKg": 33.43,
+      "treesEquivalent": 1.6,
+      "costSaved": 7.34,
+      "peakKw": 3.02,
+      "peakTime": "17:57"
+    },
+    {
+      "date": "2026-01-08",
+      "totalKwh": 38.7,
+      "co2OffsetKg": 31.73,
+      "treesEquivalent": 1.5,
+      "costSaved": 6.97,
+      "peakKw": 2.88,
+      "peakTime": "19:46"
+    },
+    {
+      "date": "2026-01-09",
+      "totalKwh": 36.82,
+      "co2OffsetKg": 30.19,
+      "treesEquivalent": 1.4,
+      "costSaved": 6.63,
+      "peakKw": 2.74,
+      "peakTime": "18:35"
+    },
+    {
+      "date": "2026-01-10",
+      "totalKwh": 41.55,
+      "co2OffsetKg": 34.07,
+      "treesEquivalent": 1.6,
+      "costSaved": 7.48,
+      "peakKw": 2.9,
+      "peakTime": "17:24"
+    },
+    {
+      "date": "2026-01-11",
+      "totalKwh": 40.07,
+      "co2OffsetKg": 32.86,
+      "treesEquivalent": 1.6,
+      "costSaved": 7.21,
+      "peakKw": 4.02,
+      "peakTime": "19:13"
+    },
+    {
+      "date": "2026-01-12",
+      "totalKwh": 33.1,
+      "co2OffsetKg": 27.14,
+      "treesEquivalent": 1.3,
+      "costSaved": 5.96,
+      "peakKw": 3.58,
+      "peakTime": "18:02"
+    },
+    {
+      "date": "2026-01-13",
+      "totalKwh": 32.67,
+      "co2OffsetKg": 26.79,
+      "treesEquivalent": 1.3,
+      "costSaved": 5.88,
+      "peakKw": 3.44,
+      "peakTime": "17:51"
+    },
+    {
+      "date": "2026-01-14",
+      "totalKwh": 32.7,
+      "co2OffsetKg": 26.81,
+      "treesEquivalent": 1.3,
+      "costSaved": 5.89,
+      "peakKw": 3.3,
+      "peakTime": "19:40"
+    },
+    {
+      "date": "2026-01-15",
+      "totalKwh": 33.16,
+      "co2OffsetKg": 27.19,
+      "treesEquivalent": 1.3,
+      "costSaved": 5.97,
+      "peakKw": 3.16,
+      "peakTime": "18:29"
+    },
+    {
+      "date": "2026-01-16",
+      "totalKwh": 34.03,
+      "co2OffsetKg": 27.9,
+      "treesEquivalent": 1.3,
+      "costSaved": 6.13,
+      "peakKw": 3.02,
+      "peakTime": "17:18"
+    },
+    {
+      "date": "2026-01-17",
+      "totalKwh": 41.6,
+      "co2OffsetKg": 34.11,
+      "treesEquivalent": 1.6,
+      "costSaved": 7.49,
+      "peakKw": 3.18,
+      "peakTime": "19:07"
+    },
+    {
+      "date": "2026-01-18",
+      "totalKwh": 43.38,
+      "co2OffsetKg": 35.57,
+      "treesEquivalent": 1.7,
+      "costSaved": 7.81,
+      "peakKw": 3.04,
+      "peakTime": "18:56"
+    },
+    {
+      "date": "2026-01-19",
+      "totalKwh": 38.47,
+      "co2OffsetKg": 31.55,
+      "treesEquivalent": 1.5,
+      "costSaved": 6.92,
+      "peakKw": 2.6,
+      "peakTime": "17:45"
+    },
+    {
+      "date": "2026-01-20",
+      "totalKwh": 40.29,
+      "co2OffsetKg": 33.04,
+      "treesEquivalent": 1.6,
+      "costSaved": 7.25,
+      "peakKw": 3.72,
+      "peakTime": "19:34"
+    },
+    {
+      "date": "2026-01-21",
+      "totalKwh": 42.13,
+      "co2OffsetKg": 34.55,
+      "treesEquivalent": 1.6,
+      "costSaved": 7.58,
+      "peakKw": 3.58,
+      "peakTime": "18:23"
+    },
+    {
+      "date": "2026-01-22",
+      "totalKwh": 43.88,
+      "co2OffsetKg": 35.98,
+      "treesEquivalent": 1.7,
+      "costSaved": 7.9,
+      "peakKw": 3.44,
+      "peakTime": "17:12"
+    },
+    {
+      "date": "2026-01-23",
+      "totalKwh": 45.46,
+      "co2OffsetKg": 37.28,
+      "treesEquivalent": 1.8,
+      "costSaved": 8.18,
+      "peakKw": 3.3,
+      "peakTime": "19:01"
+    },
+    {
+      "date": "2026-01-24",
+      "totalKwh": 55.21,
+      "co2OffsetKg": 45.27,
+      "treesEquivalent": 2.2,
+      "costSaved": 9.94,
+      "peakKw": 3.46,
+      "peakTime": "18:50"
+    },
+    {
+      "date": "2026-01-25",
+      "totalKwh": 56.41,
+      "co2OffsetKg": 46.26,
+      "treesEquivalent": 2.2,
+      "costSaved": 10.15,
+      "peakKw": 3.32,
+      "peakTime": "17:39"
+    },
+    {
+      "date": "2026-01-26",
+      "totalKwh": 48.45,
+      "co2OffsetKg": 39.73,
+      "treesEquivalent": 1.9,
+      "costSaved": 8.72,
+      "peakKw": 2.88,
+      "peakTime": "19:28"
+    },
+    {
+      "date": "2026-01-27",
+      "totalKwh": 48.71,
+      "co2OffsetKg": 39.94,
+      "treesEquivalent": 1.9,
+      "costSaved": 8.77,
+      "peakKw": 2.74,
+      "peakTime": "18:17"
+    },
+    {
+      "date": "2026-01-28",
+      "totalKwh": 48.58,
+      "co2OffsetKg": 39.84,
+      "treesEquivalent": 1.9,
+      "costSaved": 8.74,
+      "peakKw": 2.6,
+      "peakTime": "17:06"
+    },
+    {
+      "date": "2026-01-29",
+      "totalKwh": 48.07,
+      "co2OffsetKg": 39.42,
+      "treesEquivalent": 1.9,
+      "costSaved": 8.65,
+      "peakKw": 3.72,
+      "peakTime": "19:55"
+    },
+    {
+      "date": "2026-01-30",
+      "totalKwh": 47.22,
+      "co2OffsetKg": 38.72,
+      "treesEquivalent": 1.8,
+      "costSaved": 8.5,
+      "peakKw": 3.58,
+      "peakTime": "18:44"
+    },
+    {
+      "date": "2026-01-31",
+      "totalKwh": 54.39,
+      "co2OffsetKg": 44.6,
+      "treesEquivalent": 2.1,
+      "costSaved": 9.79,
+      "peakKw": 3.74,
+      "peakTime": "17:33"
+    },
+    {
+      "date": "2026-02-01",
+      "totalKwh": 52.81,
+      "co2OffsetKg": 43.3,
+      "treesEquivalent": 2.1,
+      "costSaved": 9.51,
+      "peakKw": 3.6,
+      "peakTime": "19:22"
+    },
+    {
+      "date": "2026-02-02",
+      "totalKwh": 43.29,
+      "co2OffsetKg": 35.5,
+      "treesEquivalent": 1.7,
+      "costSaved": 7.79,
+      "peakKw": 3.16,
+      "peakTime": "18:11"
+    },
+    {
+      "date": "2026-02-03",
+      "totalKwh": 41.8,
+      "co2OffsetKg": 34.28,
+      "treesEquivalent": 1.6,
+      "costSaved": 7.52,
+      "peakKw": 3.02,
+      "peakTime": "17:00"
+    },
+    {
+      "date": "2026-02-04",
+      "totalKwh": 40.37,
+      "co2OffsetKg": 33.1,
+      "treesEquivalent": 1.6,
+      "costSaved": 7.27,
+      "peakKw": 2.88,
+      "peakTime": "19:49"
+    },
+    {
+      "date": "2026-02-05",
+      "totalKwh": 39.1,
+      "co2OffsetKg": 32.06,
+      "treesEquivalent": 1.5,
+      "costSaved": 7.04,
+      "peakKw": 2.74,
+      "peakTime": "18:38"
+    },
+    {
+      "date": "2026-02-06",
+      "totalKwh": 38.07,
+      "co2OffsetKg": 31.22,
+      "treesEquivalent": 1.5,
+      "costSaved": 6.85,
+      "peakKw": 2.6,
+      "peakTime": "17:27"
+    },
+    {
+      "date": "2026-02-07",
+      "totalKwh": 44.07,
+      "co2OffsetKg": 36.14,
+      "treesEquivalent": 1.7,
+      "costSaved": 7.93,
+      "peakKw": 4.02,
+      "peakTime": "19:16"
+    },
+    {
+      "date": "2026-02-08",
+      "totalKwh": 43.67,
+      "co2OffsetKg": 35.81,
+      "treesEquivalent": 1.7,
+      "costSaved": 7.86,
+      "peakKw": 3.88,
+      "peakTime": "18:05"
+    },
+    {
+      "date": "2026-02-09",
+      "totalKwh": 37.07,
+      "co2OffsetKg": 30.4,
+      "treesEquivalent": 1.4,
+      "costSaved": 6.67,
+      "peakKw": 3.44,
+      "peakTime": "17:54"
+    },
+    {
+      "date": "2026-02-10",
+      "totalKwh": 37.56,
+      "co2OffsetKg": 30.8,
+      "treesEquivalent": 1.5,
+      "costSaved": 6.76,
+      "peakKw": 3.3,
+      "peakTime": "19:43"
+    },
+    {
+      "date": "2026-02-11",
+      "totalKwh": 38.47,
+      "co2OffsetKg": 31.55,
+      "treesEquivalent": 1.5,
+      "costSaved": 6.92,
+      "peakKw": 3.16,
+      "peakTime": "18:32"
+    },
+    {
+      "date": "2026-02-12",
+      "totalKwh": 39.76,
+      "co2OffsetKg": 32.6,
+      "treesEquivalent": 1.6,
+      "costSaved": 7.16,
+      "peakKw": 3.02,
+      "peakTime": "17:21"
+    },
+    {
+      "date": "2026-02-13",
+      "totalKwh": 41.41,
+      "co2OffsetKg": 33.96,
+      "treesEquivalent": 1.6,
+      "costSaved": 7.45,
+      "peakKw": 2.88,
+      "peakTime": "19:10"
+    },
+    {
+      "date": "2026-02-14",
+      "totalKwh": 51.12,
+      "co2OffsetKg": 41.92,
+      "treesEquivalent": 2,
+      "costSaved": 9.2,
+      "peakKw": 3.04,
+      "peakTime": "18:59"
+    },
+    {
+      "date": "2026-02-15",
+      "totalKwh": 53.62,
+      "co2OffsetKg": 43.97,
+      "treesEquivalent": 2.1,
+      "costSaved": 9.65,
+      "peakKw": 2.9,
+      "peakTime": "17:48"
+    },
+    {
+      "date": "2026-02-16",
+      "totalKwh": 47.65,
+      "co2OffsetKg": 39.07,
+      "treesEquivalent": 1.9,
+      "costSaved": 8.58,
+      "peakKw": 3.72,
+      "peakTime": "19:37"
+    },
+    {
+      "date": "2026-02-17",
+      "totalKwh": 49.88,
+      "co2OffsetKg": 40.9,
+      "treesEquivalent": 1.9,
+      "costSaved": 8.98,
+      "peakKw": 3.58,
+      "peakTime": "18:26"
+    },
+    {
+      "date": "2026-02-18",
+      "totalKwh": 52.01,
+      "co2OffsetKg": 42.65,
+      "treesEquivalent": 2,
+      "costSaved": 9.36,
+      "peakKw": 3.44,
+      "peakTime": "17:15"
+    },
+    {
+      "date": "2026-02-19",
+      "totalKwh": 53.95,
+      "co2OffsetKg": 44.24,
+      "treesEquivalent": 2.1,
+      "costSaved": 9.71,
+      "peakKw": 3.3,
+      "peakTime": "19:04"
+    },
+    {
+      "date": "2026-02-20",
+      "totalKwh": 55.62,
+      "co2OffsetKg": 45.61,
+      "treesEquivalent": 2.2,
+      "costSaved": 10.01,
+      "peakKw": 3.16,
+      "peakTime": "18:53"
+    },
+    {
+      "date": "2026-02-21",
+      "totalKwh": 67.2,
+      "co2OffsetKg": 55.1,
+      "treesEquivalent": 2.6,
+      "costSaved": 12.1,
+      "peakKw": 3.32,
+      "peakTime": "17:42"
+    },
+    {
+      "date": "2026-02-22",
+      "totalKwh": 68.3,
+      "co2OffsetKg": 56.01,
+      "treesEquivalent": 2.7,
+      "costSaved": 12.29,
+      "peakKw": 3.18,
+      "peakTime": "19:31"
+    },
+    {
+      "date": "2026-02-23",
+      "totalKwh": 58.39,
+      "co2OffsetKg": 47.88,
+      "treesEquivalent": 2.3,
+      "costSaved": 10.51,
+      "peakKw": 2.74,
+      "peakTime": "18:20"
+    },
+    {
+      "date": "2026-02-24",
+      "totalKwh": 58.45,
+      "co2OffsetKg": 47.93,
+      "treesEquivalent": 2.3,
+      "costSaved": 10.52,
+      "peakKw": 2.6,
+      "peakTime": "17:09"
+    },
+    {
+      "date": "2026-02-25",
+      "totalKwh": 58.08,
+      "co2OffsetKg": 47.63,
+      "treesEquivalent": 2.3,
+      "costSaved": 10.45,
+      "peakKw": 3.72,
+      "peakTime": "19:58"
+    },
+    {
+      "date": "2026-02-26",
+      "totalKwh": 57.3,
+      "co2OffsetKg": 46.99,
+      "treesEquivalent": 2.2,
+      "costSaved": 10.31,
+      "peakKw": 3.58,
+      "peakTime": "18:47"
+    },
+    {
+      "date": "2026-02-27",
+      "totalKwh": 56.18,
+      "co2OffsetKg": 46.07,
+      "treesEquivalent": 2.2,
+      "costSaved": 10.11,
+      "peakKw": 3.44,
+      "peakTime": "17:36"
+    },
+    {
+      "date": "2026-02-28",
+      "totalKwh": 64.63,
+      "co2OffsetKg": 53,
+      "treesEquivalent": 2.5,
+      "costSaved": 11.63,
+      "peakKw": 3.6,
+      "peakTime": "19:25"
+    },
+    {
+      "date": "2026-03-01",
+      "totalKwh": 62.74,
+      "co2OffsetKg": 51.45,
+      "treesEquivalent": 2.5,
+      "costSaved": 11.29,
+      "peakKw": 3.46,
+      "peakTime": "18:14"
+    },
+    {
+      "date": "2026-03-02",
+      "totalKwh": 51.46,
+      "co2OffsetKg": 42.2,
+      "treesEquivalent": 2,
+      "costSaved": 9.26,
+      "peakKw": 3.02,
+      "peakTime": "17:03"
+    },
+    {
+      "date": "2026-03-03",
+      "totalKwh": 49.74,
+      "co2OffsetKg": 40.79,
+      "treesEquivalent": 1.9,
+      "costSaved": 8.95,
+      "peakKw": 2.88,
+      "peakTime": "19:52"
+    },
+    {
+      "date": "2026-03-04",
+      "totalKwh": 48.11,
+      "co2OffsetKg": 39.45,
+      "treesEquivalent": 1.9,
+      "costSaved": 8.66,
+      "peakKw": 2.74,
+      "peakTime": "18:41"
+    },
+    {
+      "date": "2026-03-05",
+      "totalKwh": 46.65,
+      "co2OffsetKg": 38.25,
+      "treesEquivalent": 1.8,
+      "costSaved": 8.4,
+      "peakKw": 2.6,
+      "peakTime": "17:30"
+    },
+    {
+      "date": "2026-03-06",
+      "totalKwh": 45.44,
+      "co2OffsetKg": 37.26,
+      "treesEquivalent": 1.8,
+      "costSaved": 8.18,
+      "peakKw": 3.72,
+      "peakTime": "19:19"
+    },
+    {
+      "date": "2026-03-07",
+      "totalKwh": 52.56,
+      "co2OffsetKg": 43.1,
+      "treesEquivalent": 2.1,
+      "costSaved": 9.46,
+      "peakKw": 3.88,
+      "peakTime": "18:08"
+    },
+    {
+      "date": "2026-03-08",
+      "totalKwh": 51.93,
+      "co2OffsetKg": 42.58,
+      "treesEquivalent": 2,
+      "costSaved": 9.35,
+      "peakKw": 3.74,
+      "peakTime": "17:57"
+    },
+    {
+      "date": "2026-03-09",
+      "totalKwh": 43.87,
+      "co2OffsetKg": 35.97,
+      "treesEquivalent": 1.7,
+      "costSaved": 7.9,
+      "peakKw": 3.3,
+      "peakTime": "19:46"
+    },
+    {
+      "date": "2026-03-10",
+      "totalKwh": 44.12,
+      "co2OffsetKg": 36.18,
+      "treesEquivalent": 1.7,
+      "costSaved": 7.94,
+      "peakKw": 3.16,
+      "peakTime": "18:35"
+    },
+    {
+      "date": "2026-03-11",
+      "totalKwh": 44.74,
+      "co2OffsetKg": 36.69,
+      "treesEquivalent": 1.7,
+      "costSaved": 8.05,
+      "peakKw": 3.02,
+      "peakTime": "17:24"
+    },
+    {
+      "date": "2026-03-12",
+      "totalKwh": 45.69,
+      "co2OffsetKg": 37.47,
+      "treesEquivalent": 1.8,
+      "costSaved": 8.22,
+      "peakKw": 2.88,
+      "peakTime": "19:13"
+    },
+    {
+      "date": "2026-03-13",
+      "totalKwh": 46.92,
+      "co2OffsetKg": 38.47,
+      "treesEquivalent": 1.8,
+      "costSaved": 8.45,
+      "peakKw": 2.74,
+      "peakTime": "18:02"
+    },
+    {
+      "date": "2026-03-14",
+      "totalKwh": 57.06,
+      "co2OffsetKg": 46.79,
+      "treesEquivalent": 2.2,
+      "costSaved": 10.27,
+      "peakKw": 2.9,
+      "peakTime": "17:51"
+    },
+    {
+      "date": "2026-03-15",
+      "totalKwh": 58.88,
+      "co2OffsetKg": 48.28,
+      "treesEquivalent": 2.3,
+      "costSaved": 10.6,
+      "peakKw": 4.02,
+      "peakTime": "19:40"
+    },
+    {
+      "date": "2026-03-16",
+      "totalKwh": 51.47,
+      "co2OffsetKg": 42.21,
+      "treesEquivalent": 2,
+      "costSaved": 9.26,
+      "peakKw": 3.58,
+      "peakTime": "18:29"
+    },
+    {
+      "date": "2026-03-17",
+      "totalKwh": 52.97,
+      "co2OffsetKg": 43.44,
+      "treesEquivalent": 2.1,
+      "costSaved": 9.53,
+      "peakKw": 3.44,
+      "peakTime": "17:18"
+    },
+    {
+      "date": "2026-03-18",
+      "totalKwh": 54.3,
+      "co2OffsetKg": 44.53,
+      "treesEquivalent": 2.1,
+      "costSaved": 9.77,
+      "peakKw": 3.3,
+      "peakTime": "19:07"
+    },
+    {
+      "date": "2026-03-19",
+      "totalKwh": 55.38,
+      "co2OffsetKg": 45.41,
+      "treesEquivalent": 2.2,
+      "costSaved": 9.97,
+      "peakKw": 3.16,
+      "peakTime": "18:56"
+    },
+    {
+      "date": "2026-03-20",
+      "totalKwh": 56.14,
+      "co2OffsetKg": 46.03,
+      "treesEquivalent": 2.2,
+      "costSaved": 10.11,
+      "peakKw": 3.02,
+      "peakTime": "17:45"
+    },
+    {
+      "date": "2026-03-21",
+      "totalKwh": 66.7,
+      "co2OffsetKg": 54.69,
+      "treesEquivalent": 2.6,
+      "costSaved": 12.01,
+      "peakKw": 3.18,
+      "peakTime": "19:34"
+    },
+    {
+      "date": "2026-03-22",
+      "totalKwh": 66.66,
+      "co2OffsetKg": 54.66,
+      "treesEquivalent": 2.6,
+      "costSaved": 12,
+      "peakKw": 3.04,
+      "peakTime": "18:23"
+    },
+    {
+      "date": "2026-03-23",
+      "totalKwh": 56.02,
+      "co2OffsetKg": 45.94,
+      "treesEquivalent": 2.2,
+      "costSaved": 10.08,
+      "peakKw": 2.6,
+      "peakTime": "17:12"
+    },
+    {
+      "date": "2026-03-24",
+      "totalKwh": 55.12,
+      "co2OffsetKg": 45.2,
+      "treesEquivalent": 2.2,
+      "costSaved": 9.92,
+      "peakKw": 3.72,
+      "peakTime": "19:01"
+    },
+    {
+      "date": "2026-03-25",
+      "totalKwh": 53.83,
+      "co2OffsetKg": 44.14,
+      "treesEquivalent": 2.1,
+      "costSaved": 9.69,
+      "peakKw": 3.58,
+      "peakTime": "18:50"
+    },
+    {
+      "date": "2026-03-26",
+      "totalKwh": 52.19,
+      "co2OffsetKg": 42.8,
+      "treesEquivalent": 2,
+      "costSaved": 9.39,
+      "peakKw": 3.44,
+      "peakTime": "17:39"
+    },
+    {
+      "date": "2026-03-27",
+      "totalKwh": 50.26,
+      "co2OffsetKg": 41.21,
+      "treesEquivalent": 2,
+      "costSaved": 9.05,
+      "peakKw": 3.3,
+      "peakTime": "19:28"
+    },
+    {
+      "date": "2026-03-28",
+      "totalKwh": 56.8,
+      "co2OffsetKg": 46.58,
+      "treesEquivalent": 2.2,
+      "costSaved": 10.22,
+      "peakKw": 3.46,
+      "peakTime": "18:17"
+    },
+    {
+      "date": "2026-03-29",
+      "totalKwh": 54.16,
+      "co2OffsetKg": 44.41,
+      "treesEquivalent": 2.1,
+      "costSaved": 9.75,
+      "peakKw": 3.32,
+      "peakTime": "17:06"
+    },
+    {
+      "date": "2026-03-30",
+      "totalKwh": 43.65,
+      "co2OffsetKg": 35.79,
+      "treesEquivalent": 1.7,
+      "costSaved": 7.86,
+      "peakKw": 2.88,
+      "peakTime": "19:55"
+    },
+    {
+      "date": "2026-03-31",
+      "totalKwh": 41.49,
+      "co2OffsetKg": 34.02,
+      "treesEquivalent": 1.6,
+      "costSaved": 7.47,
+      "peakKw": 2.74,
+      "peakTime": "18:44"
+    },
+    {
+      "date": "2026-04-01",
+      "totalKwh": 39.51,
+      "co2OffsetKg": 32.4,
+      "treesEquivalent": 1.5,
+      "costSaved": 7.11,
+      "peakKw": 2.6,
+      "peakTime": "17:33"
+    },
+    {
+      "date": "2026-04-02",
+      "totalKwh": 37.8,
+      "co2OffsetKg": 31,
+      "treesEquivalent": 1.5,
+      "costSaved": 6.8,
+      "peakKw": 3.72,
+      "peakTime": "19:22"
+    },
+    {
+      "date": "2026-04-03",
+      "totalKwh": 36.42,
+      "co2OffsetKg": 29.86,
+      "treesEquivalent": 1.4,
+      "costSaved": 6.56,
+      "peakKw": 3.58,
+      "peakTime": "18:11"
+    },
+    {
+      "date": "2026-04-04",
+      "totalKwh": 41.81,
+      "co2OffsetKg": 34.28,
+      "treesEquivalent": 1.6,
+      "costSaved": 7.53,
+      "peakKw": 3.74,
+      "peakTime": "17:00"
+    },
+    {
+      "date": "2026-04-05",
+      "totalKwh": 41.15,
+      "co2OffsetKg": 33.74,
+      "treesEquivalent": 1.6,
+      "costSaved": 7.41,
+      "peakKw": 3.6,
+      "peakTime": "19:49"
+    },
+    {
+      "date": "2026-04-06",
+      "totalKwh": 34.75,
+      "co2OffsetKg": 28.49,
+      "treesEquivalent": 1.4,
+      "costSaved": 6.25,
+      "peakKw": 3.16,
+      "peakTime": "18:38"
+    },
+    {
+      "date": "2026-04-07",
+      "totalKwh": 35.05,
+      "co2OffsetKg": 28.74,
+      "treesEquivalent": 1.4,
+      "costSaved": 6.31,
+      "peakKw": 3.02,
+      "peakTime": "17:27"
+    },
+    {
+      "date": "2026-04-08",
+      "totalKwh": 35.74,
+      "co2OffsetKg": 29.31,
+      "treesEquivalent": 1.4,
+      "costSaved": 6.43,
+      "peakKw": 2.88,
+      "peakTime": "19:16"
+    },
+    {
+      "date": "2026-04-09",
+      "totalKwh": 36.78,
+      "co2OffsetKg": 30.16,
+      "treesEquivalent": 1.4,
+      "costSaved": 6.62,
+      "peakKw": 2.74,
+      "peakTime": "18:05"
+    },
+    {
+      "date": "2026-04-10",
+      "totalKwh": 38.09,
+      "co2OffsetKg": 31.23,
+      "treesEquivalent": 1.5,
+      "costSaved": 6.86,
+      "peakKw": 2.6,
+      "peakTime": "17:54"
+    },
+    {
+      "date": "2026-04-11",
+      "totalKwh": 46.73,
+      "co2OffsetKg": 38.32,
+      "treesEquivalent": 1.8,
+      "costSaved": 8.41,
+      "peakKw": 4.02,
+      "peakTime": "19:43"
+    },
+    {
+      "date": "2026-04-12",
+      "totalKwh": 48.62,
+      "co2OffsetKg": 39.87,
+      "treesEquivalent": 1.9,
+      "costSaved": 8.75,
+      "peakKw": 3.88,
+      "peakTime": "18:32"
+    },
+    {
+      "date": "2026-04-13",
+      "totalKwh": 42.82,
+      "co2OffsetKg": 35.11,
+      "treesEquivalent": 1.7,
+      "costSaved": 7.71,
+      "peakKw": 3.44,
+      "peakTime": "17:21"
+    },
+    {
+      "date": "2026-04-14",
+      "totalKwh": 44.34,
+      "co2OffsetKg": 36.36,
+      "treesEquivalent": 1.7,
+      "costSaved": 7.98,
+      "peakKw": 3.3,
+      "peakTime": "19:10"
+    },
+    {
+      "date": "2026-04-15",
+      "totalKwh": 45.69,
+      "co2OffsetKg": 37.47,
+      "treesEquivalent": 1.8,
+      "costSaved": 8.22,
+      "peakKw": 3.16,
+      "peakTime": "18:59"
+    },
+    {
+      "date": "2026-04-16",
+      "totalKwh": 46.78,
+      "co2OffsetKg": 38.36,
+      "treesEquivalent": 1.8,
+      "costSaved": 8.42,
+      "peakKw": 3.02,
+      "peakTime": "17:48"
+    },
+    {
+      "date": "2026-04-17",
+      "totalKwh": 47.55,
+      "co2OffsetKg": 38.99,
+      "treesEquivalent": 1.9,
+      "costSaved": 8.56,
+      "peakKw": 2.88,
+      "peakTime": "19:37"
+    },
+    {
+      "date": "2026-04-18",
+      "totalKwh": 56.59,
+      "co2OffsetKg": 46.4,
+      "treesEquivalent": 2.2,
+      "costSaved": 10.19,
+      "peakKw": 3.04,
+      "peakTime": "18:26"
+    },
+    {
+      "date": "2026-04-19",
+      "totalKwh": 56.61,
+      "co2OffsetKg": 46.42,
+      "treesEquivalent": 2.2,
+      "costSaved": 10.19,
+      "peakKw": 2.9,
+      "peakTime": "17:15"
+    },
+    {
+      "date": "2026-04-20",
+      "totalKwh": 47.61,
+      "co2OffsetKg": 39.04,
+      "treesEquivalent": 1.9,
+      "costSaved": 8.57,
+      "peakKw": 3.72,
+      "peakTime": "19:04"
+    },
+    {
+      "date": "2026-04-21",
+      "totalKwh": 46.86,
+      "co2OffsetKg": 38.43,
+      "treesEquivalent": 1.8,
+      "costSaved": 8.43,
+      "peakKw": 3.58,
+      "peakTime": "18:53"
+    },
+    {
+      "date": "2026-04-22",
+      "totalKwh": 45.79,
+      "co2OffsetKg": 37.55,
+      "treesEquivalent": 1.8,
+      "costSaved": 8.24,
+      "peakKw": 3.44,
+      "peakTime": "17:42"
+    },
+    {
+      "date": "2026-04-23",
+      "totalKwh": 44.45,
+      "co2OffsetKg": 36.45,
+      "treesEquivalent": 1.7,
+      "costSaved": 8,
+      "peakKw": 3.3,
+      "peakTime": "19:31"
+    },
+    {
+      "date": "2026-04-24",
+      "totalKwh": 42.91,
+      "co2OffsetKg": 35.19,
+      "treesEquivalent": 1.7,
+      "costSaved": 7.72,
+      "peakKw": 3.16,
+      "peakTime": "18:20"
+    },
+    {
+      "date": "2026-04-25",
+      "totalKwh": 48.68,
+      "co2OffsetKg": 39.92,
+      "treesEquivalent": 1.9,
+      "costSaved": 8.76,
+      "peakKw": 3.32,
+      "peakTime": "17:09"
+    },
+    {
+      "date": "2026-04-26",
+      "totalKwh": 46.72,
+      "co2OffsetKg": 38.31,
+      "treesEquivalent": 1.8,
+      "costSaved": 8.41,
+      "peakKw": 3.18,
+      "peakTime": "19:58"
+    },
+    {
+      "date": "2026-04-27",
+      "totalKwh": 38,
+      "co2OffsetKg": 31.16,
+      "treesEquivalent": 1.5,
+      "costSaved": 6.84,
+      "peakKw": 2.74,
+      "peakTime": "18:47"
+    },
+    {
+      "date": "2026-04-28",
+      "totalKwh": 36.59,
+      "co2OffsetKg": 30,
+      "treesEquivalent": 1.4,
+      "costSaved": 6.59,
+      "peakKw": 2.6,
+      "peakTime": "17:36"
+    },
+    {
+      "date": "2026-04-29",
+      "totalKwh": 35.43,
+      "co2OffsetKg": 29.05,
+      "treesEquivalent": 1.4,
+      "costSaved": 6.38,
+      "peakKw": 3.72,
+      "peakTime": "19:25"
+    },
+    {
+      "date": "2026-04-30",
+      "totalKwh": 34.6,
+      "co2OffsetKg": 28.37,
+      "treesEquivalent": 1.4,
+      "costSaved": 6.23,
+      "peakKw": 3.58,
+      "peakTime": "18:14"
+    },
+    {
+      "date": "2026-05-01",
+      "totalKwh": 34.16,
+      "co2OffsetKg": 28.01,
+      "treesEquivalent": 1.3,
+      "costSaved": 6.15,
+      "peakKw": 3.44,
+      "peakTime": "17:03"
+    },
+    {
+      "date": "2026-05-02",
+      "totalKwh": 40.28,
+      "co2OffsetKg": 33.03,
+      "treesEquivalent": 1.6,
+      "costSaved": 7.25,
+      "peakKw": 3.6,
+      "peakTime": "19:52"
+    },
+    {
+      "date": "2026-05-03",
+      "totalKwh": 40.78,
+      "co2OffsetKg": 33.44,
+      "treesEquivalent": 1.6,
+      "costSaved": 7.34,
+      "peakKw": 3.46,
+      "peakTime": "18:41"
+    },
+    {
+      "date": "2026-05-04",
+      "totalKwh": 35.41,
+      "co2OffsetKg": 29.04,
+      "treesEquivalent": 1.4,
+      "costSaved": 6.37,
+      "peakKw": 3.02,
+      "peakTime": "17:30"
+    },
+    {
+      "date": "2026-05-05",
+      "totalKwh": 36.67,
+      "co2OffsetKg": 30.07,
+      "treesEquivalent": 1.4,
+      "costSaved": 6.6,
+      "peakKw": 2.88,
+      "peakTime": "19:19"
+    },
+    {
+      "date": "2026-05-06",
+      "totalKwh": 38.29,
+      "co2OffsetKg": 31.4,
+      "treesEquivalent": 1.5,
+      "costSaved": 6.89,
+      "peakKw": 2.74,
+      "peakTime": "18:08"
+    },
+    {
+      "date": "2026-05-07",
+      "totalKwh": 40.19,
+      "co2OffsetKg": 32.96,
+      "treesEquivalent": 1.6,
+      "costSaved": 7.23,
+      "peakKw": 2.6,
+      "peakTime": "17:57"
+    },
+    {
+      "date": "2026-05-08",
+      "totalKwh": 42.3,
+      "co2OffsetKg": 34.69,
+      "treesEquivalent": 1.7,
+      "costSaved": 7.61,
+      "peakKw": 3.72,
+      "peakTime": "19:46"
+    },
+    {
+      "date": "2026-05-09",
+      "totalKwh": 52.54,
+      "co2OffsetKg": 43.08,
+      "treesEquivalent": 2.1,
+      "costSaved": 9.46,
+      "peakKw": 3.88,
+      "peakTime": "18:35"
+    },
+    {
+      "date": "2026-05-10",
+      "totalKwh": 55.18,
+      "co2OffsetKg": 45.25,
+      "treesEquivalent": 2.2,
+      "costSaved": 9.93,
+      "peakKw": 3.74,
+      "peakTime": "17:24"
+    },
+    {
+      "date": "2026-05-11",
+      "totalKwh": 48.93,
+      "co2OffsetKg": 40.12,
+      "treesEquivalent": 1.9,
+      "costSaved": 8.81,
+      "peakKw": 3.3,
+      "peakTime": "19:13"
+    },
+    {
+      "date": "2026-05-12",
+      "totalKwh": 50.91,
+      "co2OffsetKg": 41.75,
+      "treesEquivalent": 2,
+      "costSaved": 9.16,
+      "peakKw": 3.16,
+      "peakTime": "18:02"
+    },
+    {
+      "date": "2026-05-13",
+      "totalKwh": 52.64,
+      "co2OffsetKg": 43.16,
+      "treesEquivalent": 2.1,
+      "costSaved": 9.48,
+      "peakKw": 3.02,
+      "peakTime": "17:51"
+    },
+    {
+      "date": "2026-05-14",
+      "totalKwh": 54.03,
+      "co2OffsetKg": 44.3,
+      "treesEquivalent": 2.1,
+      "costSaved": 9.73,
+      "peakKw": 2.88,
+      "peakTime": "19:40"
+    },
+    {
+      "date": "2026-05-15",
+      "totalKwh": 55.05,
+      "co2OffsetKg": 45.14,
+      "treesEquivalent": 2.1,
+      "costSaved": 9.91,
+      "peakKw": 2.74,
+      "peakTime": "18:29"
+    },
+    {
+      "date": "2026-05-16",
+      "totalKwh": 65.66,
+      "co2OffsetKg": 53.84,
+      "treesEquivalent": 2.6,
+      "costSaved": 11.82,
+      "peakKw": 2.9,
+      "peakTime": "17:18"
+    },
+    {
+      "date": "2026-05-17",
+      "totalKwh": 65.85,
+      "co2OffsetKg": 54,
+      "treesEquivalent": 2.6,
+      "costSaved": 11.85,
+      "peakKw": 4.02,
+      "peakTime": "19:07"
+    },
+    {
+      "date": "2026-05-18",
+      "totalKwh": 55.55,
+      "co2OffsetKg": 45.55,
+      "treesEquivalent": 2.2,
+      "costSaved": 10,
+      "peakKw": 3.58,
+      "peakTime": "18:56"
+    },
+    {
+      "date": "2026-05-19",
+      "totalKwh": 54.91,
+      "co2OffsetKg": 45.03,
+      "treesEquivalent": 2.1,
+      "costSaved": 9.88,
+      "peakKw": 3.44,
+      "peakTime": "17:45"
+    },
+    {
+      "date": "2026-05-20",
+      "totalKwh": 53.94,
+      "co2OffsetKg": 44.23,
+      "treesEquivalent": 2.1,
+      "costSaved": 9.71,
+      "peakKw": 3.3,
+      "peakTime": "19:34"
+    },
+    {
+      "date": "2026-05-21",
+      "totalKwh": 52.69,
+      "co2OffsetKg": 43.21,
+      "treesEquivalent": 2.1,
+      "costSaved": 9.48,
+      "peakKw": 3.16,
+      "peakTime": "18:23"
+    },
+    {
+      "date": "2026-05-22",
+      "totalKwh": 51.27,
+      "co2OffsetKg": 42.04,
+      "treesEquivalent": 2,
+      "costSaved": 9.23,
+      "peakKw": 3.02,
+      "peakTime": "17:12"
+    },
+    {
+      "date": "2026-05-23",
+      "totalKwh": 58.7,
+      "co2OffsetKg": 48.13,
+      "treesEquivalent": 2.3,
+      "costSaved": 10.57,
+      "peakKw": 3.18,
+      "peakTime": "19:01"
+    },
+    {
+      "date": "2026-05-24",
+      "totalKwh": 56.91,
+      "co2OffsetKg": 46.67,
+      "treesEquivalent": 2.2,
+      "costSaved": 10.24,
+      "peakKw": 3.04,
+      "peakTime": "18:50"
+    },
+    {
+      "date": "2026-05-25",
+      "totalKwh": 46.81,
+      "co2OffsetKg": 38.38,
+      "treesEquivalent": 1.8,
+      "costSaved": 8.43,
+      "peakKw": 2.6,
+      "peakTime": "17:39"
+    },
+    {
+      "date": "2026-05-26",
+      "totalKwh": 45.57,
+      "co2OffsetKg": 37.37,
+      "treesEquivalent": 1.8,
+      "costSaved": 8.2,
+      "peakKw": 3.72,
+      "peakTime": "19:28"
+    },
+    {
+      "date": "2026-05-27",
+      "totalKwh": 44.59,
+      "co2OffsetKg": 36.56,
+      "treesEquivalent": 1.7,
+      "costSaved": 8.03,
+      "peakKw": 3.58,
+      "peakTime": "18:17"
+    },
+    {
+      "date": "2026-05-28",
+      "totalKwh": 43.93,
+      "co2OffsetKg": 36.02,
+      "treesEquivalent": 1.7,
+      "costSaved": 7.91,
+      "peakKw": 3.44,
+      "peakTime": "17:06"
+    },
+    {
+      "date": "2026-05-29",
+      "totalKwh": 43.64,
+      "co2OffsetKg": 35.78,
+      "treesEquivalent": 1.7,
+      "costSaved": 7.86,
+      "peakKw": 3.3,
+      "peakTime": "19:55"
+    },
+    {
+      "date": "2026-05-30",
+      "totalKwh": 51.61,
+      "co2OffsetKg": 42.32,
+      "treesEquivalent": 2,
+      "costSaved": 9.29,
+      "peakKw": 3.46,
+      "peakTime": "18:44"
+    },
+    {
+      "date": "2026-05-31",
+      "totalKwh": 52.19,
+      "co2OffsetKg": 42.8,
+      "treesEquivalent": 2,
+      "costSaved": 9.39,
+      "peakKw": 3.32,
+      "peakTime": "17:33"
+    },
+    {
+      "date": "2026-06-01",
+      "totalKwh": 45.1,
+      "co2OffsetKg": 36.98,
+      "treesEquivalent": 1.8,
+      "costSaved": 8.12,
+      "peakKw": 2.88,
+      "peakTime": "19:22"
+    },
+    {
+      "date": "2026-06-02",
+      "totalKwh": 46.29,
+      "co2OffsetKg": 37.96,
+      "treesEquivalent": 1.8,
+      "costSaved": 8.33,
+      "peakKw": 2.74,
+      "peakTime": "18:11"
+    },
+    {
+      "date": "2026-06-03",
+      "totalKwh": 47.75,
+      "co2OffsetKg": 39.16,
+      "treesEquivalent": 1.9,
+      "costSaved": 8.59,
+      "peakKw": 2.6,
+      "peakTime": "17:00"
+    },
+    {
+      "date": "2026-06-04",
+      "totalKwh": 49.41,
+      "co2OffsetKg": 40.52,
+      "treesEquivalent": 1.9,
+      "costSaved": 8.89,
+      "peakKw": 3.72,
+      "peakTime": "19:49"
+    },
+    {
+      "date": "2026-06-05",
+      "totalKwh": 51.17,
+      "co2OffsetKg": 41.96,
+      "treesEquivalent": 2,
+      "costSaved": 9.21,
+      "peakKw": 3.58,
+      "peakTime": "18:38"
+    },
+    {
+      "date": "2026-06-06",
+      "totalKwh": 62.48,
+      "co2OffsetKg": 51.23,
+      "treesEquivalent": 2.4,
+      "costSaved": 11.25,
+      "peakKw": 3.74,
+      "peakTime": "17:27"
+    },
+    {
+      "date": "2026-06-07",
+      "totalKwh": 64.48,
+      "co2OffsetKg": 52.87,
+      "treesEquivalent": 2.5,
+      "costSaved": 11.61,
+      "peakKw": 3.6,
+      "peakTime": "19:16"
+    },
+    {
+      "date": "2026-06-08",
+      "totalKwh": 56.16,
+      "co2OffsetKg": 46.05,
+      "treesEquivalent": 2.2,
+      "costSaved": 10.11,
+      "peakKw": 3.16,
+      "peakTime": "18:05"
+    },
+    {
+      "date": "2026-06-09",
+      "totalKwh": 57.41,
+      "co2OffsetKg": 47.08,
+      "treesEquivalent": 2.2,
+      "costSaved": 10.33,
+      "peakKw": 3.02,
+      "peakTime": "17:54"
+    },
+    {
+      "date": "2026-06-10",
+      "totalKwh": 58.33,
+      "co2OffsetKg": 47.83,
+      "treesEquivalent": 2.3,
+      "costSaved": 10.5,
+      "peakKw": 2.88,
+      "peakTime": "19:43"
+    },
+    {
+      "date": "2026-06-11",
+      "totalKwh": 58.85,
+      "co2OffsetKg": 48.26,
+      "treesEquivalent": 2.3,
+      "costSaved": 10.59,
+      "peakKw": 2.74,
+      "peakTime": "18:32"
+    },
+    {
+      "date": "2026-06-12",
+      "totalKwh": 58.95,
+      "co2OffsetKg": 48.34,
+      "treesEquivalent": 2.3,
+      "costSaved": 10.61,
+      "peakKw": 2.6,
+      "peakTime": "17:21"
+    },
+    {
+      "date": "2026-06-13",
+      "totalKwh": 69.15,
+      "co2OffsetKg": 56.7,
+      "treesEquivalent": 2.7,
+      "costSaved": 12.45,
+      "peakKw": 4.02,
+      "peakTime": "19:10"
+    },
+    {
+      "date": "2026-06-14",
+      "totalKwh": 68.22,
+      "co2OffsetKg": 55.94,
+      "treesEquivalent": 2.7,
+      "costSaved": 12.28,
+      "peakKw": 3.88,
+      "peakTime": "18:59"
+    },
+    {
+      "date": "2026-06-15",
+      "totalKwh": 56.62,
+      "co2OffsetKg": 46.43,
+      "treesEquivalent": 2.2,
+      "costSaved": 10.19,
+      "peakKw": 3.44,
+      "peakTime": "17:48"
+    },
+    {
+      "date": "2026-06-16",
+      "totalKwh": 55.06,
+      "co2OffsetKg": 45.15,
+      "treesEquivalent": 2.1,
+      "costSaved": 9.91,
+      "peakKw": 3.3,
+      "peakTime": "19:37"
+    },
+    {
+      "date": "2026-06-17",
+      "totalKwh": 53.21,
+      "co2OffsetKg": 43.63,
+      "treesEquivalent": 2.1,
+      "costSaved": 9.58,
+      "peakKw": 3.16,
+      "peakTime": "18:26"
+    },
+    {
+      "date": "2026-06-18",
+      "totalKwh": 51.14,
+      "co2OffsetKg": 41.93,
+      "treesEquivalent": 2,
+      "costSaved": 9.21,
+      "peakKw": 3.02,
+      "peakTime": "17:15"
+    },
+    {
+      "date": "2026-06-19",
+      "totalKwh": 48.96,
+      "co2OffsetKg": 40.15,
+      "treesEquivalent": 1.9,
+      "costSaved": 8.81,
+      "peakKw": 2.88,
+      "peakTime": "19:04"
+    },
+    {
+      "date": "2026-06-20",
+      "totalKwh": 55.17,
+      "co2OffsetKg": 45.24,
+      "treesEquivalent": 2.2,
+      "costSaved": 9.93,
+      "peakKw": 3.04,
+      "peakTime": "18:53"
+    },
+    {
+      "date": "2026-06-21",
+      "totalKwh": 52.66,
+      "co2OffsetKg": 43.18,
+      "treesEquivalent": 2.1,
+      "costSaved": 9.48,
+      "peakKw": 2.9,
+      "peakTime": "17:42"
+    },
+    {
+      "date": "2026-06-22",
+      "totalKwh": 42.66,
+      "co2OffsetKg": 34.98,
+      "treesEquivalent": 1.7,
+      "costSaved": 7.68,
+      "peakKw": 3.72,
+      "peakTime": "19:31"
+    },
+    {
+      "date": "2026-06-23",
+      "totalKwh": 40.96,
+      "co2OffsetKg": 33.59,
+      "treesEquivalent": 1.6,
+      "costSaved": 7.37,
+      "peakKw": 3.58,
+      "peakTime": "18:20"
+    },
+    {
+      "date": "2026-06-24",
+      "totalKwh": 39.57,
+      "co2OffsetKg": 32.45,
+      "treesEquivalent": 1.5,
+      "costSaved": 7.12,
+      "peakKw": 3.44,
+      "peakTime": "17:09"
+    },
+    {
+      "date": "2026-06-25",
+      "totalKwh": 38.56,
+      "co2OffsetKg": 31.62,
+      "treesEquivalent": 1.5,
+      "costSaved": 6.94,
+      "peakKw": 3.3,
+      "peakTime": "19:58"
+    },
+    {
+      "date": "2026-06-26",
+      "totalKwh": 37.97,
+      "co2OffsetKg": 31.14,
+      "treesEquivalent": 1.5,
+      "costSaved": 6.83,
+      "peakKw": 3.16,
+      "peakTime": "18:47"
+    },
+    {
+      "date": "2026-06-27",
+      "totalKwh": 44.59,
+      "co2OffsetKg": 36.56,
+      "treesEquivalent": 1.7,
+      "costSaved": 8.03,
+      "peakKw": 3.32,
+      "peakTime": "17:36"
+    },
+    {
+      "date": "2026-06-28",
+      "totalKwh": 44.87,
+      "co2OffsetKg": 36.79,
+      "treesEquivalent": 1.8,
+      "costSaved": 8.08,
+      "peakKw": 3.18,
+      "peakTime": "19:25"
+    },
+    {
+      "date": "2026-06-29",
+      "totalKwh": 38.64,
+      "co2OffsetKg": 31.68,
+      "treesEquivalent": 1.5,
+      "costSaved": 6.96,
+      "peakKw": 2.74,
+      "peakTime": "18:14"
+    },
+    {
+      "date": "2026-06-30",
+      "totalKwh": 39.58,
+      "co2OffsetKg": 32.46,
+      "treesEquivalent": 1.5,
+      "costSaved": 7.12,
+      "peakKw": 2.6,
+      "peakTime": "17:03"
+    },
+    {
+      "date": "2026-07-01",
+      "totalKwh": 40.78,
+      "co2OffsetKg": 33.44,
+      "treesEquivalent": 1.6,
+      "costSaved": 7.34,
+      "peakKw": 3.72,
+      "peakTime": "19:52"
+    },
+    {
+      "date": "2026-07-02",
+      "totalKwh": 42.15,
+      "co2OffsetKg": 34.56,
+      "treesEquivalent": 1.6,
+      "costSaved": 7.59,
+      "peakKw": 3.58,
+      "peakTime": "18:41"
+    },
+    {
+      "date": "2026-07-03",
+      "totalKwh": 43.61,
+      "co2OffsetKg": 35.76,
+      "treesEquivalent": 1.7,
+      "costSaved": 7.85,
+      "peakKw": 3.44,
+      "peakTime": "17:30"
+    },
+    {
+      "date": "2026-07-04",
+      "totalKwh": 53.16,
+      "co2OffsetKg": 43.59,
+      "treesEquivalent": 2.1,
+      "costSaved": 9.57,
+      "peakKw": 3.6,
+      "peakTime": "19:19"
+    },
+    {
+      "date": "2026-07-05",
+      "totalKwh": 54.75,
+      "co2OffsetKg": 44.89,
+      "treesEquivalent": 2.1,
+      "costSaved": 9.86,
+      "peakKw": 3.46,
+      "peakTime": "18:08"
+    },
+    {
+      "date": "2026-07-06",
+      "totalKwh": 47.55,
+      "co2OffsetKg": 38.99,
+      "treesEquivalent": 1.9,
+      "costSaved": 8.56,
+      "peakKw": 3.02,
+      "peakTime": "17:57"
+    },
+    {
+      "date": "2026-07-07",
+      "totalKwh": 48.43,
+      "co2OffsetKg": 39.71,
+      "treesEquivalent": 1.9,
+      "costSaved": 8.72,
+      "peakKw": 2.88,
+      "peakTime": "19:46"
+    },
+    {
+      "date": "2026-07-08",
+      "totalKwh": 48.99,
+      "co2OffsetKg": 40.17,
+      "treesEquivalent": 1.9,
+      "costSaved": 8.82,
+      "peakKw": 2.74,
+      "peakTime": "18:35"
+    },
+    {
+      "date": "2026-07-09",
+      "totalKwh": 49.17,
+      "co2OffsetKg": 40.32,
+      "treesEquivalent": 1.9,
+      "costSaved": 8.85,
+      "peakKw": 2.6,
+      "peakTime": "17:24"
+    },
+    {
+      "date": "2026-07-10",
+      "totalKwh": 48.96,
+      "co2OffsetKg": 40.15,
+      "treesEquivalent": 1.9,
+      "costSaved": 8.81,
+      "peakKw": 3.72,
+      "peakTime": "19:13"
+    },
+    {
+      "date": "2026-07-11",
+      "totalKwh": 57.06,
+      "co2OffsetKg": 46.79,
+      "treesEquivalent": 2.2,
+      "costSaved": 10.27,
+      "peakKw": 3.88,
+      "peakTime": "18:02"
+    },
+    {
+      "date": "2026-07-12",
+      "totalKwh": 55.9,
+      "co2OffsetKg": 45.84,
+      "treesEquivalent": 2.2,
+      "costSaved": 10.06,
+      "peakKw": 3.74,
+      "peakTime": "17:51"
+    },
+    {
+      "date": "2026-07-13",
+      "totalKwh": 46.07,
+      "co2OffsetKg": 37.78,
+      "treesEquivalent": 1.8,
+      "costSaved": 8.29,
+      "peakKw": 3.3,
+      "peakTime": "19:40"
+    },
+    {
+      "date": "2026-07-14",
+      "totalKwh": 44.49,
+      "co2OffsetKg": 36.48,
+      "treesEquivalent": 1.7,
+      "costSaved": 8.01,
+      "peakKw": 3.16,
+      "peakTime": "18:29"
+    },
+    {
+      "date": "2026-07-15",
+      "totalKwh": 42.71,
+      "co2OffsetKg": 35.02,
+      "treesEquivalent": 1.7,
+      "costSaved": 7.69,
+      "peakKw": 3.02,
+      "peakTime": "17:18"
+    },
+    {
+      "date": "2026-07-16",
+      "totalKwh": 40.83,
+      "co2OffsetKg": 33.48,
+      "treesEquivalent": 1.6,
+      "costSaved": 7.35,
+      "peakKw": 2.88,
+      "peakTime": "19:07"
+    },
+    {
+      "date": "2026-07-17",
+      "totalKwh": 38.94,
+      "co2OffsetKg": 31.93,
+      "treesEquivalent": 1.5,
+      "costSaved": 7.01,
+      "peakKw": 2.74,
+      "peakTime": "18:56"
+    },
+    {
+      "date": "2026-07-18",
+      "totalKwh": 43.82,
+      "co2OffsetKg": 35.93,
+      "treesEquivalent": 1.7,
+      "costSaved": 7.89,
+      "peakKw": 2.9,
+      "peakTime": "17:45"
+    },
+    {
+      "date": "2026-07-19",
+      "totalKwh": 41.91,
+      "co2OffsetKg": 34.37,
+      "treesEquivalent": 1.6,
+      "costSaved": 7.54,
+      "peakKw": 4.02,
+      "peakTime": "19:34"
+    },
+    {
+      "date": "2026-07-20",
+      "totalKwh": 34.16,
+      "co2OffsetKg": 28.01,
+      "treesEquivalent": 1.3,
+      "costSaved": 6.15,
+      "peakKw": 3.58,
+      "peakTime": "18:23"
+    },
+    {
+      "date": "2026-07-21",
+      "totalKwh": 33.14,
+      "co2OffsetKg": 27.17,
+      "treesEquivalent": 1.3,
+      "costSaved": 5.97,
+      "peakKw": 3.44,
+      "peakTime": "17:12"
+    },
+    {
+      "date": "2026-07-22",
+      "totalKwh": 32.52,
+      "co2OffsetKg": 26.67,
+      "treesEquivalent": 1.3,
+      "costSaved": 5.85,
+      "peakKw": 3.3,
+      "peakTime": "19:01"
+    },
+    {
+      "date": "2026-07-23",
+      "totalKwh": 32.33,
+      "co2OffsetKg": 26.51,
+      "treesEquivalent": 1.3,
+      "costSaved": 5.82,
+      "peakKw": 3.16,
+      "peakTime": "18:50"
+    },
+    {
+      "date": "2026-07-24",
+      "totalKwh": 32.58,
+      "co2OffsetKg": 26.72,
+      "treesEquivalent": 1.3,
+      "costSaved": 5.86,
+      "peakKw": 3.02,
+      "peakTime": "17:39"
+    },
+    {
+      "date": "2026-07-25",
+      "totalKwh": 39.28,
+      "co2OffsetKg": 32.21,
+      "treesEquivalent": 1.5,
+      "costSaved": 7.07,
+      "peakKw": 3.18,
+      "peakTime": "19:28"
+    },
+    {
+      "date": "2026-07-26",
+      "totalKwh": 40.59,
+      "co2OffsetKg": 33.28,
+      "treesEquivalent": 1.6,
+      "costSaved": 7.31,
+      "peakKw": 3.04,
+      "peakTime": "18:17"
+    },
+    {
+      "date": "2026-07-27",
+      "totalKwh": 35.88,
+      "co2OffsetKg": 29.42,
+      "treesEquivalent": 1.4,
+      "costSaved": 6.46,
+      "peakKw": 2.6,
+      "peakTime": "17:06"
+    },
+    {
+      "date": "2026-07-28",
+      "totalKwh": 37.65,
+      "co2OffsetKg": 30.87,
+      "treesEquivalent": 1.5,
+      "costSaved": 6.78,
+      "peakKw": 3.72,
+      "peakTime": "19:55"
+    },
+    {
+      "date": "2026-07-29",
+      "totalKwh": 39.64,
+      "co2OffsetKg": 32.5,
+      "treesEquivalent": 1.5,
+      "costSaved": 7.14,
+      "peakKw": 3.58,
+      "peakTime": "18:44"
+    },
+    {
+      "date": "2026-07-30",
+      "totalKwh": 41.76,
+      "co2OffsetKg": 34.24,
+      "treesEquivalent": 1.6,
+      "costSaved": 7.52,
+      "peakKw": 3.44,
+      "peakTime": "17:33"
+    },
+    {
+      "date": "2026-07-31",
+      "totalKwh": 43.9,
+      "co2OffsetKg": 36,
+      "treesEquivalent": 1.7,
+      "costSaved": 7.9,
+      "peakKw": 3.3,
+      "peakTime": "19:22"
+    },
+    {
+      "date": "2026-08-01",
+      "totalKwh": 54.25,
+      "co2OffsetKg": 44.48,
+      "treesEquivalent": 2.1,
+      "costSaved": 9.76,
+      "peakKw": 3.46,
+      "peakTime": "18:11"
+    },
+    {
+      "date": "2026-08-02",
+      "totalKwh": 56.5,
+      "co2OffsetKg": 46.33,
+      "treesEquivalent": 2.2,
+      "costSaved": 10.17,
+      "peakKw": 3.32,
+      "peakTime": "17:00"
+    },
+    {
+      "date": "2026-08-03",
+      "totalKwh": 49.54,
+      "co2OffsetKg": 40.62,
+      "treesEquivalent": 1.9,
+      "costSaved": 8.92,
+      "peakKw": 2.88,
+      "peakTime": "19:49"
+    },
+    {
+      "date": "2026-08-04",
+      "totalKwh": 50.88,
+      "co2OffsetKg": 41.72,
+      "treesEquivalent": 2,
+      "costSaved": 9.16,
+      "peakKw": 2.74,
+      "peakTime": "18:38"
+    },
+    {
+      "date": "2026-08-05",
+      "totalKwh": 51.85,
+      "co2OffsetKg": 42.52,
+      "treesEquivalent": 2,
+      "costSaved": 9.33,
+      "peakKw": 2.6,
+      "peakTime": "17:27"
+    },
+    {
+      "date": "2026-08-06",
+      "totalKwh": 52.42,
+      "co2OffsetKg": 42.98,
+      "treesEquivalent": 2,
+      "costSaved": 9.44,
+      "peakKw": 3.72,
+      "peakTime": "19:16"
+    },
+    {
+      "date": "2026-08-07",
+      "totalKwh": 52.58,
+      "co2OffsetKg": 43.12,
+      "treesEquivalent": 2.1,
+      "costSaved": 9.46,
+      "peakKw": 3.58,
+      "peakTime": "18:05"
+    },
+    {
+      "date": "2026-08-08",
+      "totalKwh": 61.75,
+      "co2OffsetKg": 50.63,
+      "treesEquivalent": 2.4,
+      "costSaved": 11.12,
+      "peakKw": 3.74,
+      "peakTime": "17:54"
+    },
+    {
+      "date": "2026-08-09",
+      "totalKwh": 61.02,
+      "co2OffsetKg": 50.04,
+      "treesEquivalent": 2.4,
+      "costSaved": 10.98,
+      "peakKw": 3.6,
+      "peakTime": "19:43"
+    },
+    {
+      "date": "2026-08-10",
+      "totalKwh": 50.78,
+      "co2OffsetKg": 41.64,
+      "treesEquivalent": 2,
+      "costSaved": 9.14,
+      "peakKw": 3.16,
+      "peakTime": "18:32"
+    },
+    {
+      "date": "2026-08-11",
+      "totalKwh": 49.6,
+      "co2OffsetKg": 40.67,
+      "treesEquivalent": 1.9,
+      "costSaved": 8.93,
+      "peakKw": 3.02,
+      "peakTime": "17:21"
+    },
+    {
+      "date": "2026-08-12",
+      "totalKwh": 48.25,
+      "co2OffsetKg": 39.56,
+      "treesEquivalent": 1.9,
+      "costSaved": 8.69,
+      "peakKw": 2.88,
+      "peakTime": "19:10"
+    },
+    {
+      "date": "2026-08-13",
+      "totalKwh": 46.83,
+      "co2OffsetKg": 38.4,
+      "treesEquivalent": 1.8,
+      "costSaved": 8.43,
+      "peakKw": 2.74,
+      "peakTime": "18:59"
+    },
+    {
+      "date": "2026-08-14",
+      "totalKwh": 45.43,
+      "co2OffsetKg": 37.25,
+      "treesEquivalent": 1.8,
+      "costSaved": 8.18,
+      "peakKw": 2.6,
+      "peakTime": "17:48"
+    },
+    {
+      "date": "2026-08-15",
+      "totalKwh": 52.09,
+      "co2OffsetKg": 42.71,
+      "treesEquivalent": 2,
+      "costSaved": 9.38,
+      "peakKw": 4.02,
+      "peakTime": "19:37"
+    },
+    {
+      "date": "2026-08-16",
+      "totalKwh": 50.8,
+      "co2OffsetKg": 41.66,
+      "treesEquivalent": 2,
+      "costSaved": 9.14,
+      "peakKw": 3.88,
+      "peakTime": "18:26"
+    },
+    {
+      "date": "2026-08-17",
+      "totalKwh": 42.24,
+      "co2OffsetKg": 34.64,
+      "treesEquivalent": 1.6,
+      "costSaved": 7.6,
+      "peakKw": 3.44,
+      "peakTime": "17:15"
+    },
+    {
+      "date": "2026-08-18",
+      "totalKwh": 41.77,
+      "co2OffsetKg": 34.25,
+      "treesEquivalent": 1.6,
+      "costSaved": 7.52,
+      "peakKw": 3.3,
+      "peakTime": "19:04"
+    },
+    {
+      "date": "2026-08-19",
+      "totalKwh": 41.67,
+      "co2OffsetKg": 34.17,
+      "treesEquivalent": 1.6,
+      "costSaved": 7.5,
+      "peakKw": 3.16,
+      "peakTime": "18:53"
+    },
+    {
+      "date": "2026-08-20",
+      "totalKwh": 41.97,
+      "co2OffsetKg": 34.42,
+      "treesEquivalent": 1.6,
+      "costSaved": 7.55,
+      "peakKw": 3.02,
+      "peakTime": "17:42"
+    },
+    {
+      "date": "2026-08-21",
+      "totalKwh": 42.67,
+      "co2OffsetKg": 34.99,
+      "treesEquivalent": 1.7,
+      "costSaved": 7.68,
+      "peakKw": 2.88,
+      "peakTime": "19:31"
+    },
+    {
+      "date": "2026-08-22",
+      "totalKwh": 51.63,
+      "co2OffsetKg": 42.34,
+      "treesEquivalent": 2,
+      "costSaved": 9.29,
+      "peakKw": 3.04,
+      "peakTime": "18:20"
+    },
+    {
+      "date": "2026-08-23",
+      "totalKwh": 53.3,
+      "co2OffsetKg": 43.71,
+      "treesEquivalent": 2.1,
+      "costSaved": 9.59,
+      "peakKw": 2.9,
+      "peakTime": "17:09"
+    },
+    {
+      "date": "2026-08-24",
+      "totalKwh": 46.86,
+      "co2OffsetKg": 38.43,
+      "treesEquivalent": 1.8,
+      "costSaved": 8.43,
+      "peakKw": 3.72,
+      "peakTime": "19:58"
+    },
+    {
+      "date": "2026-08-25",
+      "totalKwh": 48.74,
+      "co2OffsetKg": 39.97,
+      "treesEquivalent": 1.9,
+      "costSaved": 8.77,
+      "peakKw": 3.58,
+      "peakTime": "18:47"
+    },
+    {
+      "date": "2026-08-26",
+      "totalKwh": 50.73,
+      "co2OffsetKg": 41.6,
+      "treesEquivalent": 2,
+      "costSaved": 9.13,
+      "peakKw": 3.44,
+      "peakTime": "17:36"
+    },
+    {
+      "date": "2026-08-27",
+      "totalKwh": 52.73,
+      "co2OffsetKg": 43.24,
+      "treesEquivalent": 2.1,
+      "costSaved": 9.49,
+      "peakKw": 3.3,
+      "peakTime": "19:25"
+    },
+    {
+      "date": "2026-08-28",
+      "totalKwh": 54.64,
+      "co2OffsetKg": 44.8,
+      "treesEquivalent": 2.1,
+      "costSaved": 9.84,
+      "peakKw": 3.16,
+      "peakTime": "18:14"
+    },
+    {
+      "date": "2026-08-29",
+      "totalKwh": 66.52,
+      "co2OffsetKg": 54.55,
+      "treesEquivalent": 2.6,
+      "costSaved": 11.97,
+      "peakKw": 3.32,
+      "peakTime": "17:03"
+    },
+    {
+      "date": "2026-08-30",
+      "totalKwh": 68.25,
+      "co2OffsetKg": 55.96,
+      "treesEquivalent": 2.7,
+      "costSaved": 12.29,
+      "peakKw": 3.18,
+      "peakTime": "19:52"
+    },
+    {
+      "date": "2026-08-31",
+      "totalKwh": 58.96,
+      "co2OffsetKg": 48.35,
+      "treesEquivalent": 2.3,
+      "costSaved": 10.61,
+      "peakKw": 2.74,
+      "peakTime": "18:41"
+    },
+    {
+      "date": "2026-09-01",
+      "totalKwh": 59.69,
+      "co2OffsetKg": 48.95,
+      "treesEquivalent": 2.3,
+      "costSaved": 10.74,
+      "peakKw": 2.6,
+      "peakTime": "17:30"
+    },
+    {
+      "date": "2026-09-02",
+      "totalKwh": 59.98,
+      "co2OffsetKg": 49.18,
+      "treesEquivalent": 2.3,
+      "costSaved": 10.8,
+      "peakKw": 3.72,
+      "peakTime": "19:19"
+    },
+    {
+      "date": "2026-09-03",
+      "totalKwh": 59.82,
+      "co2OffsetKg": 49.05,
+      "treesEquivalent": 2.3,
+      "costSaved": 10.77,
+      "peakKw": 3.58,
+      "peakTime": "18:08"
+    },
+    {
+      "date": "2026-09-04",
+      "totalKwh": 59.22,
+      "co2OffsetKg": 48.56,
+      "treesEquivalent": 2.3,
+      "costSaved": 10.66,
+      "peakKw": 3.44,
+      "peakTime": "17:57"
+    },
+    {
+      "date": "2026-09-05",
+      "totalKwh": 68.69,
+      "co2OffsetKg": 56.33,
+      "treesEquivalent": 2.7,
+      "costSaved": 12.36,
+      "peakKw": 3.6,
+      "peakTime": "19:46"
+    },
+    {
+      "date": "2026-09-06",
+      "totalKwh": 67.06,
+      "co2OffsetKg": 54.99,
+      "treesEquivalent": 2.6,
+      "costSaved": 12.07,
+      "peakKw": 3.46,
+      "peakTime": "18:35"
+    },
+    {
+      "date": "2026-09-07",
+      "totalKwh": 55.15,
+      "co2OffsetKg": 45.22,
+      "treesEquivalent": 2.2,
+      "costSaved": 9.93,
+      "peakKw": 3.02,
+      "peakTime": "17:24"
+    },
+    {
+      "date": "2026-09-08",
+      "totalKwh": 53.25,
+      "co2OffsetKg": 43.66,
+      "treesEquivalent": 2.1,
+      "costSaved": 9.58,
+      "peakKw": 2.88,
+      "peakTime": "19:13"
+    },
+    {
+      "date": "2026-09-09",
+      "totalKwh": 51.22,
+      "co2OffsetKg": 42,
+      "treesEquivalent": 2,
+      "costSaved": 9.22,
+      "peakKw": 2.74,
+      "peakTime": "18:02"
+    },
+    {
+      "date": "2026-09-10",
+      "totalKwh": 49.16,
+      "co2OffsetKg": 40.31,
+      "treesEquivalent": 1.9,
+      "costSaved": 8.85,
+      "peakKw": 2.6,
+      "peakTime": "17:51"
+    },
+    {
+      "date": "2026-09-11",
+      "totalKwh": 47.18,
+      "co2OffsetKg": 38.69,
+      "treesEquivalent": 1.8,
+      "costSaved": 8.49,
+      "peakKw": 3.72,
+      "peakTime": "19:40"
+    },
+    {
+      "date": "2026-09-12",
+      "totalKwh": 53.51,
+      "co2OffsetKg": 43.88,
+      "treesEquivalent": 2.1,
+      "costSaved": 9.63,
+      "peakKw": 3.88,
+      "peakTime": "18:29"
+    },
+    {
+      "date": "2026-09-13",
+      "totalKwh": 51.64,
+      "co2OffsetKg": 42.34,
+      "treesEquivalent": 2,
+      "costSaved": 9.3,
+      "peakKw": 3.74,
+      "peakTime": "17:18"
+    },
+    {
+      "date": "2026-09-14",
+      "totalKwh": 42.49,
+      "co2OffsetKg": 34.84,
+      "treesEquivalent": 1.7,
+      "costSaved": 7.65,
+      "peakKw": 3.3,
+      "peakTime": "19:07"
+    },
+    {
+      "date": "2026-09-15",
+      "totalKwh": 41.59,
+      "co2OffsetKg": 34.1,
+      "treesEquivalent": 1.6,
+      "costSaved": 7.49,
+      "peakKw": 3.16,
+      "peakTime": "18:56"
+    },
+    {
+      "date": "2026-09-16",
+      "totalKwh": 41.08,
+      "co2OffsetKg": 33.69,
+      "treesEquivalent": 1.6,
+      "costSaved": 7.39,
+      "peakKw": 3.02,
+      "peakTime": "17:45"
+    },
+    {
+      "date": "2026-09-17",
+      "totalKwh": 40.97,
+      "co2OffsetKg": 33.6,
+      "treesEquivalent": 1.6,
+      "costSaved": 7.37,
+      "peakKw": 2.88,
+      "peakTime": "19:34"
+    },
+    {
+      "date": "2026-09-18",
+      "totalKwh": 41.26,
+      "co2OffsetKg": 33.83,
+      "treesEquivalent": 1.6,
+      "costSaved": 7.43,
+      "peakKw": 2.74,
+      "peakTime": "18:23"
+    },
+    {
+      "date": "2026-09-19",
+      "totalKwh": 49.45,
+      "co2OffsetKg": 40.55,
+      "treesEquivalent": 1.9,
+      "costSaved": 8.9,
+      "peakKw": 2.9,
+      "peakTime": "17:12"
+    },
+    {
+      "date": "2026-09-20",
+      "totalKwh": 50.58,
+      "co2OffsetKg": 41.48,
+      "treesEquivalent": 2,
+      "costSaved": 9.1,
+      "peakKw": 4.02,
+      "peakTime": "19:01"
+    },
+    {
+      "date": "2026-09-21",
+      "totalKwh": 44.06,
+      "co2OffsetKg": 36.13,
+      "treesEquivalent": 1.7,
+      "costSaved": 7.93,
+      "peakKw": 3.58,
+      "peakTime": "18:50"
+    },
+    {
+      "date": "2026-09-22",
+      "totalKwh": 45.41,
+      "co2OffsetKg": 37.24,
+      "treesEquivalent": 1.8,
+      "costSaved": 8.17,
+      "peakKw": 3.44,
+      "peakTime": "17:39"
+    },
+    {
+      "date": "2026-09-23",
+      "totalKwh": 46.83,
+      "co2OffsetKg": 38.4,
+      "treesEquivalent": 1.8,
+      "costSaved": 8.43,
+      "peakKw": 3.3,
+      "peakTime": "19:28"
+    },
+    {
+      "date": "2026-09-24",
+      "totalKwh": 48.21,
+      "co2OffsetKg": 39.53,
+      "treesEquivalent": 1.9,
+      "costSaved": 8.68,
+      "peakKw": 3.16,
+      "peakTime": "18:17"
+    },
+    {
+      "date": "2026-09-25",
+      "totalKwh": 49.48,
+      "co2OffsetKg": 40.57,
+      "treesEquivalent": 1.9,
+      "costSaved": 8.91,
+      "peakKw": 3.02,
+      "peakTime": "17:06"
+    },
+    {
+      "date": "2026-09-26",
+      "totalKwh": 59.62,
+      "co2OffsetKg": 48.89,
+      "treesEquivalent": 2.3,
+      "costSaved": 10.73,
+      "peakKw": 3.18,
+      "peakTime": "19:55"
+    },
+    {
+      "date": "2026-09-27",
+      "totalKwh": 60.53,
+      "co2OffsetKg": 49.63,
+      "treesEquivalent": 2.4,
+      "costSaved": 10.9,
+      "peakKw": 3.04,
+      "peakTime": "18:44"
+    },
+    {
+      "date": "2026-09-28",
+      "totalKwh": 51.72,
+      "co2OffsetKg": 42.41,
+      "treesEquivalent": 2,
+      "costSaved": 9.31,
+      "peakKw": 2.6,
+      "peakTime": "17:33"
+    },
+    {
+      "date": "2026-09-29",
+      "totalKwh": 51.76,
+      "co2OffsetKg": 42.44,
+      "treesEquivalent": 2,
+      "costSaved": 9.32,
+      "peakKw": 3.72,
+      "peakTime": "19:22"
+    },
+    {
+      "date": "2026-09-30",
+      "totalKwh": 51.39,
+      "co2OffsetKg": 42.14,
+      "treesEquivalent": 2,
+      "costSaved": 9.25,
+      "peakKw": 3.58,
+      "peakTime": "18:11"
+    },
+    {
+      "date": "2026-10-01",
+      "totalKwh": 50.61,
+      "co2OffsetKg": 41.5,
+      "treesEquivalent": 2,
+      "costSaved": 9.11,
+      "peakKw": 3.44,
+      "peakTime": "17:00"
+    },
+    {
+      "date": "2026-10-02",
+      "totalKwh": 49.45,
+      "co2OffsetKg": 40.55,
+      "treesEquivalent": 1.9,
+      "costSaved": 8.9,
+      "peakKw": 3.3,
+      "peakTime": "19:49"
+    },
+    {
+      "date": "2026-10-03",
+      "totalKwh": 56.58,
+      "co2OffsetKg": 46.4,
+      "treesEquivalent": 2.2,
+      "costSaved": 10.18,
+      "peakKw": 3.46,
+      "peakTime": "18:38"
+    },
+    {
+      "date": "2026-10-04",
+      "totalKwh": 54.48,
+      "co2OffsetKg": 44.67,
+      "treesEquivalent": 2.1,
+      "costSaved": 9.81,
+      "peakKw": 3.32,
+      "peakTime": "17:27"
+    },
+    {
+      "date": "2026-10-05",
+      "totalKwh": 44.2,
+      "co2OffsetKg": 36.24,
+      "treesEquivalent": 1.7,
+      "costSaved": 7.96,
+      "peakKw": 2.88,
+      "peakTime": "19:16"
+    },
+    {
+      "date": "2026-10-06",
+      "totalKwh": 42.11,
+      "co2OffsetKg": 34.53,
+      "treesEquivalent": 1.6,
+      "costSaved": 7.58,
+      "peakKw": 2.74,
+      "peakTime": "18:05"
+    },
+    {
+      "date": "2026-10-07",
+      "totalKwh": 40.01,
+      "co2OffsetKg": 32.81,
+      "treesEquivalent": 1.6,
+      "costSaved": 7.2,
+      "peakKw": 2.6,
+      "peakTime": "17:54"
+    },
+    {
+      "date": "2026-10-08",
+      "totalKwh": 38,
+      "co2OffsetKg": 31.16,
+      "treesEquivalent": 1.5,
+      "costSaved": 6.84,
+      "peakKw": 3.72,
+      "peakTime": "19:43"
+    },
+    {
+      "date": "2026-10-09",
+      "totalKwh": 36.17,
+      "co2OffsetKg": 29.66,
+      "treesEquivalent": 1.4,
+      "costSaved": 6.51,
+      "peakKw": 3.58,
+      "peakTime": "18:32"
+    },
+    {
+      "date": "2026-10-10",
+      "totalKwh": 40.83,
+      "co2OffsetKg": 33.48,
+      "treesEquivalent": 1.6,
+      "costSaved": 7.35,
+      "peakKw": 3.74,
+      "peakTime": "17:21"
+    },
+    {
+      "date": "2026-10-11",
+      "totalKwh": 39.39,
+      "co2OffsetKg": 32.3,
+      "treesEquivalent": 1.5,
+      "costSaved": 7.09,
+      "peakKw": 3.6,
+      "peakTime": "19:10"
+    },
+    {
+      "date": "2026-10-12",
+      "totalKwh": 32.55,
+      "co2OffsetKg": 26.69,
+      "treesEquivalent": 1.3,
+      "costSaved": 5.86,
+      "peakKw": 3.16,
+      "peakTime": "18:59"
+    },
+    {
+      "date": "2026-10-13",
+      "totalKwh": 32.15,
+      "co2OffsetKg": 26.36,
+      "treesEquivalent": 1.3,
+      "costSaved": 5.79,
+      "peakKw": 3.02,
+      "peakTime": "17:48"
+    },
+    {
+      "date": "2026-10-14",
+      "totalKwh": 32.2,
+      "co2OffsetKg": 26.4,
+      "treesEquivalent": 1.3,
+      "costSaved": 5.8,
+      "peakKw": 2.88,
+      "peakTime": "19:37"
+    },
+    {
+      "date": "2026-10-15",
+      "totalKwh": 32.7,
+      "co2OffsetKg": 26.81,
+      "treesEquivalent": 1.3,
+      "costSaved": 5.89,
+      "peakKw": 2.74,
+      "peakTime": "18:26"
+    },
+    {
+      "date": "2026-10-16",
+      "totalKwh": 33.61,
+      "co2OffsetKg": 27.56,
+      "treesEquivalent": 1.3,
+      "costSaved": 6.05,
+      "peakKw": 2.6,
+      "peakTime": "17:15"
+    },
+    {
+      "date": "2026-10-17",
+      "totalKwh": 41.17,
+      "co2OffsetKg": 33.76,
+      "treesEquivalent": 1.6,
+      "costSaved": 7.41,
+      "peakKw": 4.02,
+      "peakTime": "19:04"
+    },
+    {
+      "date": "2026-10-18",
+      "totalKwh": 43.03,
+      "co2OffsetKg": 35.28,
+      "treesEquivalent": 1.7,
+      "costSaved": 7.75,
+      "peakKw": 3.88,
+      "peakTime": "18:53"
+    },
+    {
+      "date": "2026-10-19",
+      "totalKwh": 38.26,
+      "co2OffsetKg": 31.37,
+      "treesEquivalent": 1.5,
+      "costSaved": 6.89,
+      "peakKw": 3.44,
+      "peakTime": "17:42"
+    },
+    {
+      "date": "2026-10-20",
+      "totalKwh": 40.18,
+      "co2OffsetKg": 32.95,
+      "treesEquivalent": 1.6,
+      "costSaved": 7.23,
+      "peakKw": 3.3,
+      "peakTime": "19:31"
+    },
+    {
+      "date": "2026-10-21",
+      "totalKwh": 42.13,
+      "co2OffsetKg": 34.55,
+      "treesEquivalent": 1.6,
+      "costSaved": 7.58,
+      "peakKw": 3.16,
+      "peakTime": "18:20"
+    },
+    {
+      "date": "2026-10-22",
+      "totalKwh": 44.02,
+      "co2OffsetKg": 36.1,
+      "treesEquivalent": 1.7,
+      "costSaved": 7.92,
+      "peakKw": 3.02,
+      "peakTime": "17:09"
+    },
+    {
+      "date": "2026-10-23",
+      "totalKwh": 45.74,
+      "co2OffsetKg": 37.51,
+      "treesEquivalent": 1.8,
+      "costSaved": 8.23,
+      "peakKw": 2.88,
+      "peakTime": "19:58"
+    },
+    {
+      "date": "2026-10-24",
+      "totalKwh": 55.73,
+      "co2OffsetKg": 45.7,
+      "treesEquivalent": 2.2,
+      "costSaved": 10.03,
+      "peakKw": 3.04,
+      "peakTime": "18:47"
+    },
+    {
+      "date": "2026-10-25",
+      "totalKwh": 57.12,
+      "co2OffsetKg": 46.84,
+      "treesEquivalent": 2.2,
+      "costSaved": 10.28,
+      "peakKw": 2.9,
+      "peakTime": "17:36"
+    },
+    {
+      "date": "2026-10-26",
+      "totalKwh": 49.23,
+      "co2OffsetKg": 40.37,
+      "treesEquivalent": 1.9,
+      "costSaved": 8.86,
+      "peakKw": 3.72,
+      "peakTime": "19:25"
+    },
+    {
+      "date": "2026-10-27",
+      "totalKwh": 49.65,
+      "co2OffsetKg": 40.71,
+      "treesEquivalent": 1.9,
+      "costSaved": 8.94,
+      "peakKw": 3.58,
+      "peakTime": "18:14"
+    },
+    {
+      "date": "2026-10-28",
+      "totalKwh": 49.68,
+      "co2OffsetKg": 40.74,
+      "treesEquivalent": 1.9,
+      "costSaved": 8.94,
+      "peakKw": 3.44,
+      "peakTime": "17:03"
+    },
+    {
+      "date": "2026-10-29",
+      "totalKwh": 49.32,
+      "co2OffsetKg": 40.44,
+      "treesEquivalent": 1.9,
+      "costSaved": 8.88,
+      "peakKw": 3.3,
+      "peakTime": "19:52"
+    },
+    {
+      "date": "2026-10-30",
+      "totalKwh": 48.61,
+      "co2OffsetKg": 39.86,
+      "treesEquivalent": 1.9,
+      "costSaved": 8.75,
+      "peakKw": 3.16,
+      "peakTime": "18:41"
+    },
+    {
+      "date": "2026-10-31",
+      "totalKwh": 56.17,
+      "co2OffsetKg": 46.06,
+      "treesEquivalent": 2.2,
+      "costSaved": 10.11,
+      "peakKw": 3.32,
+      "peakTime": "17:30"
+    },
+    {
+      "date": "2026-11-01",
+      "totalKwh": 54.7,
+      "co2OffsetKg": 44.85,
+      "treesEquivalent": 2.1,
+      "costSaved": 9.85,
+      "peakKw": 3.18,
+      "peakTime": "19:19"
+    },
+    {
+      "date": "2026-11-02",
+      "totalKwh": 44.97,
+      "co2OffsetKg": 36.88,
+      "treesEquivalent": 1.8,
+      "costSaved": 8.09,
+      "peakKw": 2.74,
+      "peakTime": "18:08"
+    },
+    {
+      "date": "2026-11-03",
+      "totalKwh": 43.53,
+      "co2OffsetKg": 35.69,
+      "treesEquivalent": 1.7,
+      "costSaved": 7.84,
+      "peakKw": 2.6,
+      "peakTime": "17:57"
+    },
+    {
+      "date": "2026-11-04",
+      "totalKwh": 42.13,
+      "co2OffsetKg": 34.55,
+      "treesEquivalent": 1.6,
+      "costSaved": 7.58,
+      "peakKw": 3.72,
+      "peakTime": "19:46"
+    },
+    {
+      "date": "2026-11-05",
+      "totalKwh": 40.86,
+      "co2OffsetKg": 33.51,
+      "treesEquivalent": 1.6,
+      "costSaved": 7.35,
+      "peakKw": 3.58,
+      "peakTime": "18:35"
+    },
+    {
+      "date": "2026-11-06",
+      "totalKwh": 39.82,
+      "co2OffsetKg": 32.65,
+      "treesEquivalent": 1.6,
+      "costSaved": 7.17,
+      "peakKw": 3.44,
+      "peakTime": "17:24"
+    },
+    {
+      "date": "2026-11-07",
+      "totalKwh": 46.09,
+      "co2OffsetKg": 37.79,
+      "treesEquivalent": 1.8,
+      "costSaved": 8.3,
+      "peakKw": 3.6,
+      "peakTime": "19:13"
+    },
+    {
+      "date": "2026-11-08",
+      "totalKwh": 45.62,
+      "co2OffsetKg": 37.41,
+      "treesEquivalent": 1.8,
+      "costSaved": 8.21,
+      "peakKw": 3.46,
+      "peakTime": "18:02"
+    },
+    {
+      "date": "2026-11-09",
+      "totalKwh": 38.66,
+      "co2OffsetKg": 31.7,
+      "treesEquivalent": 1.5,
+      "costSaved": 6.96,
+      "peakKw": 3.02,
+      "peakTime": "17:51"
+    },
+    {
+      "date": "2026-11-10",
+      "totalKwh": 39.07,
+      "co2OffsetKg": 32.04,
+      "treesEquivalent": 1.5,
+      "costSaved": 7.03,
+      "peakKw": 2.88,
+      "peakTime": "19:40"
+    },
+    {
+      "date": "2026-11-11",
+      "totalKwh": 39.9,
+      "co2OffsetKg": 32.72,
+      "treesEquivalent": 1.6,
+      "costSaved": 7.18,
+      "peakKw": 2.74,
+      "peakTime": "18:29"
+    },
+    {
+      "date": "2026-11-12",
+      "totalKwh": 41.11,
+      "co2OffsetKg": 33.71,
+      "treesEquivalent": 1.6,
+      "costSaved": 7.4,
+      "peakKw": 2.6,
+      "peakTime": "17:18"
+    },
+    {
+      "date": "2026-11-13",
+      "totalKwh": 42.67,
+      "co2OffsetKg": 34.99,
+      "treesEquivalent": 1.7,
+      "costSaved": 7.68,
+      "peakKw": 3.72,
+      "peakTime": "19:07"
+    },
+    {
+      "date": "2026-11-14",
+      "totalKwh": 52.52,
+      "co2OffsetKg": 43.07,
+      "treesEquivalent": 2.1,
+      "costSaved": 9.45,
+      "peakKw": 3.88,
+      "peakTime": "18:56"
+    },
+    {
+      "date": "2026-11-15",
+      "totalKwh": 54.94,
+      "co2OffsetKg": 45.05,
+      "treesEquivalent": 2.1,
+      "costSaved": 9.89,
+      "peakKw": 3.74,
+      "peakTime": "17:45"
+    },
+    {
+      "date": "2026-11-16",
+      "totalKwh": 48.72,
+      "co2OffsetKg": 39.95,
+      "treesEquivalent": 1.9,
+      "costSaved": 8.77,
+      "peakKw": 3.3,
+      "peakTime": "19:34"
+    },
+    {
+      "date": "2026-11-17",
+      "totalKwh": 50.89,
+      "co2OffsetKg": 41.73,
+      "treesEquivalent": 2,
+      "costSaved": 9.16,
+      "peakKw": 3.16,
+      "peakTime": "18:23"
+    },
+    {
+      "date": "2026-11-18",
+      "totalKwh": 52.98,
+      "co2OffsetKg": 43.44,
+      "treesEquivalent": 2.1,
+      "costSaved": 9.54,
+      "peakKw": 3.02,
+      "peakTime": "17:12"
+    },
+    {
+      "date": "2026-11-19",
+      "totalKwh": 54.9,
+      "co2OffsetKg": 45.02,
+      "treesEquivalent": 2.1,
+      "costSaved": 9.88,
+      "peakKw": 2.88,
+      "peakTime": "19:01"
+    },
+    {
+      "date": "2026-11-20",
+      "totalKwh": 56.55,
+      "co2OffsetKg": 46.37,
+      "treesEquivalent": 2.2,
+      "costSaved": 10.18,
+      "peakKw": 2.74,
+      "peakTime": "18:50"
+    },
+    {
+      "date": "2026-11-21",
+      "totalKwh": 68.29,
+      "co2OffsetKg": 56,
+      "treesEquivalent": 2.7,
+      "costSaved": 12.29,
+      "peakKw": 2.9,
+      "peakTime": "17:39"
+    },
+    {
+      "date": "2026-11-22",
+      "totalKwh": 69.38,
+      "co2OffsetKg": 56.89,
+      "treesEquivalent": 2.7,
+      "costSaved": 12.49,
+      "peakKw": 4.02,
+      "peakTime": "19:28"
+    },
+    {
+      "date": "2026-11-23",
+      "totalKwh": 59.29,
+      "co2OffsetKg": 48.62,
+      "treesEquivalent": 2.3,
+      "costSaved": 10.67,
+      "peakKw": 3.58,
+      "peakTime": "18:17"
+    },
+    {
+      "date": "2026-11-24",
+      "totalKwh": 59.33,
+      "co2OffsetKg": 48.65,
+      "treesEquivalent": 2.3,
+      "costSaved": 10.68,
+      "peakKw": 3.44,
+      "peakTime": "17:06"
+    },
+    {
+      "date": "2026-11-25",
+      "totalKwh": 58.94,
+      "co2OffsetKg": 48.33,
+      "treesEquivalent": 2.3,
+      "costSaved": 10.61,
+      "peakKw": 3.3,
+      "peakTime": "19:55"
+    },
+    {
+      "date": "2026-11-26",
+      "totalKwh": 58.13,
+      "co2OffsetKg": 47.67,
+      "treesEquivalent": 2.3,
+      "costSaved": 10.46,
+      "peakKw": 3.16,
+      "peakTime": "18:44"
+    },
+    {
+      "date": "2026-11-27",
+      "totalKwh": 56.96,
+      "co2OffsetKg": 46.71,
+      "treesEquivalent": 2.2,
+      "costSaved": 10.25,
+      "peakKw": 3.02,
+      "peakTime": "17:33"
+    },
+    {
+      "date": "2026-11-28",
+      "totalKwh": 65.48,
+      "co2OffsetKg": 53.69,
+      "treesEquivalent": 2.6,
+      "costSaved": 11.79,
+      "peakKw": 3.18,
+      "peakTime": "19:22"
+    },
+    {
+      "date": "2026-11-29",
+      "totalKwh": 63.49,
+      "co2OffsetKg": 52.06,
+      "treesEquivalent": 2.5,
+      "costSaved": 11.43,
+      "peakKw": 3.04,
+      "peakTime": "18:11"
+    }
+  ],
+  "todayKwh": 41.1844,
+  "todayPeakKw": 2.84,
+  "todayPeakTime": "07:42",
+  "todayHourlyKwh": [
+    {
+      "hour": "05:00",
+      "kwh": 2.4
+    },
+    {
+      "hour": "06:00",
+      "kwh": 4.8
+    },
+    {
+      "hour": "07:00",
+      "kwh": 6.3
+    },
+    {
+      "hour": "08:00",
+      "kwh": 5.9
+    },
+    {
+      "hour": "09:00",
+      "kwh": 3.7
+    },
+    {
+      "hour": "10:00",
+      "kwh": 2.1
+    },
+    {
+      "hour": "11:00",
+      "kwh": 1.8
+    },
+    {
+      "hour": "12:00",
+      "kwh": 2.9
+    },
+    {
+      "hour": "13:00",
+      "kwh": 2.2
+    },
+    {
+      "hour": "14:00",
+      "kwh": 1.9
+    },
+    {
+      "hour": "15:00",
+      "kwh": 2.6
+    },
+    {
+      "hour": "16:00",
+      "kwh": 4.2
+    }
+  ],
+  "todaySparklineKw": [
+    2.34,
+    2.3,
+    2.26,
+    2.26,
+    2.31,
+    2.34,
+    2.34,
+    2.39,
+    2.39,
+    2.38,
+    2.4,
+    2.42
+  ],
+  "heatmapMatrix": [
+    [
+      0.08,
+      0.2,
+      0.32,
+      0.44,
+      0.08,
+      3.52,
+      4.57,
+      4.76,
+      3.56,
+      2.69,
+      2.14,
+      2.51,
+      1.65,
+      2.02,
+      2.39,
+      2.01,
+      3.85,
+      4.78,
+      5.29,
+      5.02,
+      3.85,
+      1.32,
+      1.44,
+      0.44
+    ],
+    [
+      0.2,
+      0.32,
+      0.44,
+      0.08,
+      0.2,
+      3.64,
+      4.69,
+      4.4,
+      3.68,
+      2.81,
+      2.26,
+      2.15,
+      1.77,
+      2.14,
+      2.51,
+      1.65,
+      3.97,
+      4.9,
+      5.41,
+      4.66,
+      3.97,
+      1.44,
+      1.56,
+      0.08
+    ],
+    [
+      0.32,
+      0.44,
+      0.08,
+      0.2,
+      0.32,
+      3.76,
+      4.33,
+      4.52,
+      3.8,
+      2.93,
+      1.9,
+      2.27,
+      1.89,
+      2.26,
+      2.15,
+      1.77,
+      4.09,
+      5.02,
+      5.05,
+      4.78,
+      4.09,
+      1.56,
+      1.2,
+      0.2
+    ],
+    [
+      0.44,
+      0.08,
+      0.2,
+      0.32,
+      0.44,
+      3.4,
+      4.45,
+      4.64,
+      3.92,
+      2.57,
+      2.02,
+      2.39,
+      2.01,
+      1.9,
+      2.27,
+      1.89,
+      4.21,
+      4.66,
+      5.17,
+      4.9,
+      4.21,
+      1.2,
+      1.32,
+      0.32
+    ],
+    [
+      0.08,
+      0.2,
+      0.32,
+      0.44,
+      0.08,
+      3.52,
+      4.57,
+      4.76,
+      3.56,
+      2.69,
+      2.14,
+      2.51,
+      1.65,
+      2.02,
+      2.39,
+      2.01,
+      3.85,
+      4.78,
+      5.29,
+      5.02,
+      3.85,
+      1.32,
+      1.44,
+      0.44
+    ],
+    [
+      0.2,
+      0.32,
+      0.44,
+      0.08,
+      0.2,
+      2.64,
+      3.21,
+      3.3,
+      3.87,
+      4.44,
+      3.26,
+      2.9,
+      3.02,
+      3.14,
+      3.26,
+      2.9,
+      3.22,
+      3.34,
+      3.46,
+      3.1,
+      3.22,
+      1.44,
+      1.56,
+      0.08
+    ],
+    [
+      0.32,
+      0.44,
+      0.08,
+      0.2,
+      0.32,
+      2.76,
+      2.85,
+      3.42,
+      3.99,
+      4.56,
+      2.9,
+      3.02,
+      3.14,
+      3.26,
+      2.9,
+      3.02,
+      3.34,
+      3.46,
+      3.1,
+      3.22,
+      3.34,
+      1.56,
+      1.2,
+      0.2
+    ]
+  ],
+  "completedWorkouts": [
+    {
+      "id": "wk-101",
+      "machineId": "bk-01",
+      "machineName": "VoltCycle Spin BK-01",
+      "workoutType": "bike",
+      "memberName": "Elena Rostova",
+      "startTime": "06:00",
+      "endTime": "06:48",
+      "date": "2026-11-30",
+      "durationSec": 2880,
+      "energyWh": 204.8,
+      "energyKwh": 0.205,
+      "avgWatts": 256,
+      "whPerHour": 256,
+      "kwhPerHour": 0.256,
+      "isLive": false
+    },
+    {
+      "id": "wk-102",
+      "machineId": "rw-01",
+      "machineName": "HydroPull Rower RW-01",
+      "workoutType": "rower",
+      "memberName": "Devika Menon",
+      "startTime": "06:15",
+      "endTime": "06:55",
+      "date": "2026-11-30",
+      "durationSec": 2400,
+      "energyWh": 149.3,
+      "energyKwh": 0.149,
+      "avgWatts": 224,
+      "whPerHour": 224,
+      "kwhPerHour": 0.224,
+      "isLive": false
+    },
+    {
+      "id": "wk-103",
+      "machineId": "tm-01",
+      "machineName": "Strider Pro TM-01",
+      "workoutType": "treadmill",
+      "memberName": "Ananya Sharma",
+      "startTime": "06:30",
+      "endTime": "07:15",
+      "date": "2026-11-30",
+      "durationSec": 2700,
+      "energyWh": 139.5,
+      "energyKwh": 0.14,
+      "avgWatts": 186,
+      "whPerHour": 186,
+      "kwhPerHour": 0.186,
+      "isLive": false
+    },
+    {
+      "id": "wk-104",
+      "machineId": "sc-01",
+      "machineName": "ApexClimb Stair SC-01",
+      "workoutType": "stair_climber",
+      "memberName": "Zoya Khan",
+      "startTime": "07:00",
+      "endTime": "07:35",
+      "date": "2026-11-30",
+      "durationSec": 2100,
+      "energyWh": 101.5,
+      "energyKwh": 0.102,
+      "avgWatts": 174,
+      "whPerHour": 174,
+      "kwhPerHour": 0.174,
+      "isLive": false
+    },
+    {
+      "id": "wk-105",
+      "machineId": "bk-02",
+      "machineName": "VoltCycle Spin BK-02",
+      "workoutType": "bike",
+      "memberName": "Arjun Patel",
+      "startTime": "07:10",
+      "endTime": "07:55",
+      "date": "2026-11-30",
+      "durationSec": 2700,
+      "energyWh": 174,
+      "energyKwh": 0.174,
+      "avgWatts": 232,
+      "whPerHour": 232,
+      "kwhPerHour": 0.232,
+      "isLive": false
+    },
+    {
+      "id": "wk-106",
+      "machineId": "el-01",
+      "machineName": "ArcMotion Elliptical EL-01",
+      "workoutType": "elliptical",
+      "memberName": "Siddharth Rao",
+      "startTime": "07:20",
+      "endTime": "08:02",
+      "date": "2026-11-30",
+      "durationSec": 2520,
+      "energyWh": 106.4,
+      "energyKwh": 0.106,
+      "avgWatts": 152,
+      "whPerHour": 152,
+      "kwhPerHour": 0.152,
+      "isLive": false
+    },
+    {
+      "id": "wk-107",
+      "machineId": "cp-01",
+      "machineName": "DynamoRack Cable CP-01",
+      "workoutType": "cable",
+      "memberName": "Marcus Vance",
+      "startTime": "07:45",
+      "endTime": "08:15",
+      "date": "2026-11-30",
+      "durationSec": 1800,
+      "energyWh": 44,
+      "energyKwh": 0.044,
+      "avgWatts": 88,
+      "whPerHour": 88,
+      "kwhPerHour": 0.088,
+      "isLive": false
+    },
+    {
+      "id": "wk-108",
+      "machineId": "ae-01",
+      "machineName": "TorqueArm Ergo AE-01",
+      "workoutType": "arm_ergometer",
+      "memberName": "Tara Iyer",
+      "startTime": "08:00",
+      "endTime": "08:25",
+      "date": "2026-11-30",
+      "durationSec": 1500,
+      "energyWh": 30,
+      "energyKwh": 0.03,
+      "avgWatts": 72,
+      "whPerHour": 72,
+      "kwhPerHour": 0.072,
+      "isLive": false
+    },
+    {
+      "id": "wk-109",
+      "machineId": "tm-02",
+      "machineName": "Strider Pro TM-02",
+      "workoutType": "treadmill",
+      "memberName": "Vikram Nair",
+      "startTime": "08:05",
+      "endTime": "08:40",
+      "date": "2026-11-30",
+      "durationSec": 2100,
+      "energyWh": 94.5,
+      "energyKwh": 0.095,
+      "avgWatts": 162,
+      "whPerHour": 162,
+      "kwhPerHour": 0.162,
+      "isLive": false
+    },
+    {
+      "id": "wk-110",
+      "machineId": "rw-02",
+      "machineName": "HydroPull Rower RW-02",
+      "workoutType": "rower",
+      "memberName": "Liam OConnor",
+      "startTime": "08:15",
+      "endTime": "08:45",
+      "date": "2026-11-30",
+      "durationSec": 1800,
+      "energyWh": 102.5,
+      "energyKwh": 0.102,
+      "avgWatts": 205,
+      "whPerHour": 205,
+      "kwhPerHour": 0.205,
+      "isLive": false
+    }
+  ]
+}
